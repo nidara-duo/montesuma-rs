@@ -1,0 +1,1015 @@
+ScreenWidth 1024
+
+define EL_TROPHIES_OK						260
+
+Position 0 0 -300
+Size 1024 768
+Color FFFFFFFF
+
+# фон
+Element Static
+{
+ Position 0 0 0
+ Size 1024 768
+ Color (66,78,60,255)
+# Color(190,178,196,200)
+ Texture "White"
+ TextureSize 4 4
+ State Normal 0 0 4 0 4 4 0 4
+ Filter Mul
+ ZOrder 1
+}
+
+Element Static
+{
+ Position 0 0 0
+ Size 1024 768
+ Color C0FFFFFF
+ Texture "ShopBack"
+ TextureSize 256 256
+ State Normal 0 0 256 0 256 192 0 192
+ Filter Add
+ Interrupt 0
+}
+
+# ok
+Element Static
+{
+ Position 420 678 -2
+ Size 184 72
+ Text " "
+ Texture "Headers"
+ State Normal 0 184 184 184 184 256 0 256
+ ZOrder -1
+}
+
+Element Button ID EL_TROPHIES_OK
+{
+ Position 420 678 -4
+ Size 184 72
+ Picture 32 17 0
+ PictureSize 120 38
+ Text " "
+ Texture "SmallButtons"
+ State Normal 136 114 256 114 256 152 136 152
+ State Over 136 152 256 152 256 190 136 190
+ State Pressed 136 190 256 190 256 228 136 228
+ ZOrder -4
+}
+
+#
+# ToolTip
+#
+Element Static
+{
+ Position 376 420 -11
+ Size 272 32
+ Text " "
+ TextColor(255,255,72,255)
+ Alignment Center
+ ZOrder -11
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 352 404 -11
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 0 0 32 0 32 32 0 32
+ ZOrder -11
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 384 404 -11
+ Size 256 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 256 0 256 256 224 256 224 0
+ ZOrder -11
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 640 404 -11
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 32 0 64 0 64 32 32 32
+ ZOrder -11
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 352 436 -11
+ Size 32 64
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 128 0 160 0 160 64 128 64
+ ZOrder -11
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 640 436 -11
+ Size 32 64
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 160 0 192 0 192 64 160 64
+ ZOrder -11
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 352 500 -11
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 64 0 96 0 96 32 64 32
+ ZOrder -11
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 384 500 -11
+ Size 256 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 224 0 224 256 192 256 192 0
+ ZOrder -11
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 640 500 -11
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 96 0 128 0 128 32 96 32
+ ZOrder -11
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 368 420 -10
+ Size 288 96
+ Text " "
+ Texture "Back64"
+ TextureSize 64 64
+ State Normal 0 0 288 0 288 96 0 96
+ Filter Mul
+ ZOrder -10
+ Interrupt 1
+}
+
+
+#
+# Трофеи
+#
+
+# Календарь
+# База
+Element Static
+{
+ Position 322 256 -1
+ Size 40 128
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 992 596 992 636 864 636 864 596
+ Filter Mul
+ ZOrder -1
+ Interrupt 100
+}
+
+Element Static
+{
+ Position 322 256 -2
+ Size 40 128
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 992 842 992 882 864 882 864 842
+ ZOrder -2
+ Interrupt 100
+}
+
+Element Static
+{
+ Position 362 194 -1
+ Size 150 190
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 864 398 1014 398 1014 588 864 588
+ Filter Mul
+ ZOrder -1
+ Interrupt 100
+}
+
+Element Static
+{
+ Position 362 194 -2
+ Size 150 190
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 864 644 1014 644 1014 834 864 834
+ ZOrder -2
+ Interrupt 100
+}
+
+Element Static
+{
+ Position 512 194 -1
+ Size 150 190
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 1014 398 864 398 864 588 1014 588
+ Filter Mul
+ ZOrder -1
+ Interrupt 100
+}
+
+Element Static
+{
+ Position 512 194 -2
+ Size 150 190
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 1014 644 864 644 864 834 1014 834
+ ZOrder -2
+ Interrupt 100
+}
+
+Element Static
+{
+ Position 662 256 -1
+ Size 40 128
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 992 636 992 596 864 596 864 636
+ Filter Mul
+ ZOrder -1
+ Interrupt 100
+}
+
+Element Static
+{
+ Position 662 256 -2
+ Size 40 128
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 992 882 992 842 864 842 864 882
+ ZOrder -2
+ Interrupt 100
+}
+
+Element Static
+{
+ Position 322 384 -1
+ Size 40 128
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 864 596 864 636 992 636 992 596
+ Filter Mul
+ ZOrder -1
+ Interrupt 100
+}
+
+Element Static
+{
+ Position 322 384 -2
+ Size 40 128
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 864 842 864 882 992 882 992 842
+ ZOrder -2
+ Interrupt 100
+}
+
+Element Static
+{
+ Position 362 384 -1
+ Size 150 190
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 864 588 1014 588 1014 398 864 398
+ Filter Mul
+ ZOrder -1
+ Interrupt 100
+}
+
+Element Static
+{
+ Position 362 384 -2
+ Size 150 190
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 864 834 1014 834 1014 644 864 644
+ ZOrder -2
+ Interrupt 100
+}
+
+Element Static
+{
+ Position 512 384 -1
+ Size 150 190
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 1014 588 864 588 864 398 1014 398
+ Filter Mul
+ ZOrder -1
+ Interrupt 100
+}
+
+Element Static
+{
+ Position 512 384 -2
+ Size 150 190
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 1014 834 864 834 864 644 1014 644
+ ZOrder -2
+ Interrupt 100
+}
+
+Element Static
+{
+ Position 662 384 -1
+ Size 40 128
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 864 636 864 596 992 596 992 636
+ Filter Mul
+ ZOrder -1
+ Interrupt 100
+}
+
+Element Static
+{
+ Position 662 384 -2
+ Size 40 128
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 864 882 864 842 992 842 992 882
+ ZOrder -2
+ Interrupt 100
+}
+
+Element Static
+{
+ Position 416 288 -2
+ Size 192 192
+ Text " "
+ Texture "Headers"
+ State Normal 0 0 192 0 192 192 0 192
+ Filter Screen
+ ZOrder -2
+ Interrupt 100
+}
+
+# Календарь 1
+Element Static
+{
+ Position 326 198 -3
+ Size 372 372
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 482 166 854 166 854 538 482 538
+ ZOrder -3
+ Interrupt 200
+}
+
+# Календарь 2
+Element Static
+{
+ Position 326 198 -3
+ Size 372 372
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 482 542 854 542 854 914 482 914
+ ZOrder -3
+ Interrupt 200
+}
+
+# База NoTimeUp
+Element Static
+{
+ Position 225 563 -1
+ Size 110 110
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 862 170 972 170 972 280 862 280
+ Filter Mul
+ ZOrder -1
+ Interrupt 101
+}
+
+Element Static
+{
+ Position 225 563 -2
+ Size 110 110
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 860 284 970 284 970 394 860 394
+ ZOrder -2
+ Interrupt 101
+}
+
+Element Static
+{
+ Position 263 591 -3
+ Size 34 54
+ Text " "
+ Color 59FFFFFF
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 464 916 498 916 498 970 464 970
+ ZOrder -3
+ Interrupt 101
+}
+
+# База Combo
+Element Static
+{
+ Position 105 348 -1
+ Size 110 110
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 862 170 972 170 972 280 862 280
+ Filter Mul
+ ZOrder -1
+ Interrupt 102
+}
+
+Element Static
+{
+ Position 105 348 -2
+ Size 110 110
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 860 284 970 284 970 394 860 394
+ ZOrder -2
+ Interrupt 102
+}
+
+Element Static
+{
+ Position 143 376 -3
+ Size 34 54
+ Text " "
+ Color 59FFFFFF
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 464 916 498 916 498 970 464 970
+ ZOrder -3
+ Interrupt 102
+}
+
+# База Score
+Element Static
+{
+ Position 144 148 -1
+ Size 110 110
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 862 170 972 170 972 280 862 280
+ Filter Mul
+ ZOrder -1
+ Interrupt 103
+}
+
+Element Static
+{
+ Position 144 148 -2
+ Size 110 110
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 860 284 970 284 970 394 860 394
+ ZOrder -2
+ Interrupt 103
+}
+
+Element Static
+{
+ Position 182 176 -3
+ Size 34 54
+ Text " "
+ Color 59FFFFFF
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 464 916 498 916 498 970 464 970
+ ZOrder -3
+ Interrupt 103
+}
+
+# База Highscore
+Element Static
+{
+ Position 328 35 -1
+ Size 110 110
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 862 170 972 170 972 280 862 280
+ Filter Mul
+ ZOrder -1
+ Interrupt 104
+}
+
+Element Static
+{
+ Position 328 35 -2
+ Size 110 110
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 860 284 970 284 970 394 860 394
+ ZOrder -2
+ Interrupt 104
+}
+
+Element Static
+{
+ Position 366 63 -3
+ Size 34 54
+ Text " "
+ Color 59FFFFFF
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 464 916 498 916 498 970 464 970
+ ZOrder -3
+ Interrupt 104
+}
+
+# База NoHint
+Element Static
+{
+ Position 594 45 -1
+ Size 110 110
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 862 170 972 170 972 280 862 280
+ Filter Mul
+ ZOrder -1
+ Interrupt 105
+}
+
+Element Static
+{
+ Position 594 45 -2
+ Size 110 110
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 860 284 970 284 970 394 860 394
+ ZOrder -2
+ Interrupt 105
+}
+
+Element Static
+{
+ Position 632 73 -3
+ Size 34 54
+ Text " "
+ Color 59FFFFFF
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 464 916 498 916 498 970 464 970
+ ZOrder -3
+ Interrupt 105
+}
+
+# База Frenzy
+Element Static
+{
+ Position 772 146 -1
+ Size 110 110
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 862 170 972 170 972 280 862 280
+ Filter Mul
+ ZOrder -1
+ Interrupt 106
+}
+
+Element Static
+{
+ Position 772 146 -2
+ Size 110 110
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 860 284 970 284 970 394 860 394
+ ZOrder -2
+ Interrupt 106
+}
+
+Element Static
+{
+ Position 810 174 -3
+ Size 34 54
+ Text " "
+ Color 59FFFFFF
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 464 916 498 916 498 970 464 970
+ ZOrder -3
+ Interrupt 106
+}
+
+# База All bonuslevels
+Element Static
+{
+ Position 810 366 -1
+ Size 110 110
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 862 170 972 170 972 280 862 280
+ Filter Mul
+ ZOrder -1
+ Interrupt 107
+}
+
+Element Static
+{
+ Position 810 366 -2
+ Size 110 110
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 860 284 970 284 970 394 860 394
+ ZOrder -2
+ Interrupt 107
+}
+
+Element Static
+{
+ Position 848 394 -3
+ Size 34 54
+ Text " "
+ Color 59FFFFFF
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 464 916 498 916 498 970 464 970
+ ZOrder -3
+ Interrupt 107
+}
+
+# База Lastmoment
+Element Static
+{
+ Position 678 562 -1
+ Size 110 110
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 862 170 972 170 972 280 862 280
+ Filter Mul
+ ZOrder -1
+ Interrupt 108
+}
+
+Element Static
+{
+ Position 678 562 -2
+ Size 110 110
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 860 284 970 284 970 394 860 394
+ ZOrder -2
+ Interrupt 108
+}
+
+Element Static
+{
+ Position 716 590 -3
+ Size 34 54
+ Text " "
+ Color 59FFFFFF
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 464 916 498 916 498 970 464 970
+ ZOrder -3
+ Interrupt 108
+}
+
+#
+# NoTimeUp
+Element Static
+{
+ Position 196 538 -4
+ Size 168 160
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 482 2 650 2 650 162 482 162
+ ZOrder -4
+ Interrupt 201
+}
+
+Element Static
+{
+ Position 196 538 -4
+ Size 168 160
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 654 2 822 2 822 162 654 162
+ ZOrder -4
+ Interrupt 201
+}
+
+Element Static
+{
+ Position 196 538 -4
+ Size 168 160
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 826 2 994 2 994 162 826 162
+ ZOrder -4
+ Interrupt 201
+}
+
+# Combo
+Element Static
+{
+ Position 84 302 -4
+ Size 152 202
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 168 2 320 2 320 204 168 204
+ ZOrder -4
+ Interrupt 202
+}
+
+Element Static
+{
+ Position 84 302 -4
+ Size 152 202
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 168 208 320 208 320 410 168 410
+ ZOrder -4
+ Interrupt 202
+}
+
+Element Static
+{
+ Position 84 302 -4
+ Size 152 202
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 168 414 320 414 320 616 168 616
+ ZOrder -4
+ Interrupt 202
+}
+
+# Score
+Element Static
+{
+ Position 130 148 -4
+ Size 138 110
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 168 620 306 620 306 730 168 730
+ ZOrder -4
+ Interrupt 203
+}
+
+Element Static
+{
+ Position 130 148 -4
+ Size 138 110
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 168 734 306 734 306 844 168 844
+ ZOrder -4
+ Interrupt 203
+}
+
+Element Static
+{
+ Position 130 148 -4
+ Size 138 110
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 168 848 306 848 306 958 168 958
+ ZOrder -4
+ Interrupt 203
+}
+
+# HighScore
+Element Static
+{
+ Position 302 14 -4
+ Size 162 152
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 2 2 164 2 164 154 2 154
+ ZOrder -4
+ Interrupt 204
+}
+
+Element Static
+{
+ Position 302 14 -4
+ Size 162 152
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 2 158 164 158 164 310 2 310
+ ZOrder -4
+ Interrupt 204
+}
+
+Element Static
+{
+ Position 302 14 -4
+ Size 162 152
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 2 314 164 314 164 466 2 466
+ ZOrder -4
+ Interrupt 204
+}
+
+# NoHint
+Element Static
+{
+ Position 568 39 -4
+ Size 162 122
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 2 470 164 470 164 592 2 592
+ ZOrder -4
+ Interrupt 205
+}
+
+Element Static
+{
+ Position 568 39 -4
+ Size 162 122
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 2 596 164 596 164 718 2 718
+ ZOrder -4
+ Interrupt 205
+}
+
+Element Static
+{
+ Position 568 39 -4
+ Size 162 122
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 2 722 164 722 164 844 2 844
+ ZOrder -4
+ Interrupt 205
+}
+
+# Frenzy
+Element Static
+{
+ Position 750 122 -4
+ Size 154 158
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 324 2 478 2 478 160 324 160
+ ZOrder -4
+ Interrupt 206
+}
+
+Element Static
+{
+ Position 750 122 -4
+ Size 154 158
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 324 164 478 164 478 322 324 322
+ ZOrder -4
+ Interrupt 206
+}
+
+Element Static
+{
+ Position 750 122 -4
+ Size 154 158
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 324 326 478 326 478 484 324 484
+ ZOrder -4
+ Interrupt 206
+}
+
+# All Bonuslevels
+Element Static
+{
+ Position 800 348 -4
+ Size 130 146
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 2 848 132 848 132 994 2 994
+ ZOrder -4
+ Interrupt 207
+}
+
+# Lastmoment
+Element Static
+{
+ Position 664 536 -4
+ Size 138 162
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 324 488 462 488 462 650 324 650
+ ZOrder -4
+ Interrupt 208
+}
+
+Element Static
+{
+ Position 664 536 -4
+ Size 138 162
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 324 654 462 654 462 816 324 816
+ ZOrder -4
+ Interrupt 208
+}
+
+Element Static
+{
+ Position 664 536 -4
+ Size 138 162
+ Text " "
+ Texture "Trophies"
+ TextureSize 1024 1024
+ State Normal 324 820 462 820 462 982 324 982
+ ZOrder -4
+ Interrupt 208
+}
+
+
+
+

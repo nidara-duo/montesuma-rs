@@ -1,0 +1,246 @@
+ScreenWidth 1024
+
+Position 0 0 -25
+Size 1024 768
+Color FFFFFFFF
+
+# Бумага
+Element Static
+{
+ Position 112 52 -1
+ Size 800 716
+ Text " "
+ Texture "Paper"
+ TextureSize 256 256
+ State Normal 0 0 800 0 800 716 0 716
+ ZOrder -1
+}
+
+# Название газеты
+Element Static
+{
+ Position 179 93 -2
+ Size 500 100
+ Text " "
+ Texture "Newspaper5"
+ TextureSize 512 512
+ State Normal 0 0 500 0 500 100 0 100
+ Filter Mul
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 679 93 -2
+ Size 164 100
+ Text " "
+ Texture "Newspaper5"
+ TextureSize 512 512
+ State Normal 4 146 168 146 168 246 4 246
+ Filter Mul
+ ZOrder -2
+}
+
+# Двойная линия
+Element Static
+{
+ Position 167 196 -2
+ Size 690 40
+ Text " "
+ Texture "NewspaperLines"
+ TextureSize 128 8
+ State Normal 4 8 4 -682 44 -682 44 8
+ Filter Mul
+ ZOrder -2
+}
+
+# Дата
+Element Static
+{
+ Position 0 204 -5
+ Size 1024 22
+ Text "СУББОТА, 6 СЕНТЯБРЯ 1935"
+ TextColor FF000000
+ Alignment Center
+ Font 3
+ ZOrder -5
+}
+
+#Номер
+Element Static
+{
+ Position 0 204 -5
+ Size 858 22
+ Text "N249(11)"
+ TextColor FF000000
+ Alignment Right
+ Font 3
+ ZOrder -5
+}
+
+# Название статьи
+Element Static
+{
+ Position 201 236 -2
+ Size 508 42
+ Text " "
+ Texture "Newspaper5"
+ TextureSize 512 512
+ State Normal 0 102 508 102 508 144 0 144
+ Filter Mul
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 709 236 -2
+ Size 120 42
+ Text " "
+ Texture "Newspaper5"
+ TextureSize 512 512
+ State Normal 176 146 296 146 296 188 176 188
+ Filter Mul
+ ZOrder -2
+}
+
+# фото
+Element Static
+{
+ Position 397 288 -2
+ Size 462 216
+ Text " "
+ Texture "Newspaper5"
+ TextureSize 512 512
+ State Normal 0 248 462 248 462 464 0 464
+ Filter Mul
+ ZOrder -2
+}
+
+# Вертикальные линии
+Element Static
+{
+ Position 396 517 -2
+ Size 4 244
+ Text " "
+ Texture "NewspaperLines"
+ TextureSize 128 8
+ State Normal 0 0 4 0 4 232 0 232
+ Filter Mul
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 627 517 -2
+ Size 4 244
+ Text " "
+ Texture "NewspaperLines"
+ TextureSize 128 8
+ State Normal 0 0 4 0 4 232 0 232
+ Filter Mul
+ ZOrder -2
+}
+
+# Текст
+Element Static
+{
+ Position 176 284 -5
+ Size 210 14
+ Text "ТИМ ФОРЕСТМЕН"
+ TextColor FF000000
+ Alignment Center
+ Font 3
+ ZOrder -5
+}
+
+Element Static
+{
+ Position 176 304 -5
+ Size 210 14
+ Text "Невероятно, но даже когда все секреты древнего города ацтеков были раскрыты, доктор Джонс смогла сделать еще одно взрывоподобное открытие. Зажмурьтесь и представьте, что Атлантида всплыла на поверхность океана, потому что новые известия из Мексики несут в себе чудо не меньшее по масштабу. В сокровищнице, ранее открытой Эмили Джонс, ей удалось обнаружить мифический волшебный календарь Монтесумы. Который, похоже, перестал быть мифическим и стал реальным фактом."
+ Text "Научный мир бурлит,"
+ Interval 1.3
+ TextColor FF000000
+ Alignment Width
+ Font 3
+ Zorder -5
+}
+
+Element Static
+{
+ Position 406 522 -5
+ Size 210 14
+ Text "доктор Джонс открыла дверь в непознанное и ученые мира уже готовы войти в нее. Последние несколько дней телетайпы в редакции разрываются, и в каждой строчке только одно имя – Эмили Джонс."
+ Text "Прямо перед отправкой номера в печать мы узнали, что, в связи с последним открытием, на"
+ Interval 1.3
+ TextColor FF000000
+ Alignment Width
+ Font 3
+ Zorder -5
+}
+
+Element Static
+{
+ Position 640 522 -5
+ Size 210 14
+ Text "срочном заседании Археологического научного общества, его члены единогласно избрали доктора Джонс своим председателем. Эта женщина не может не удивлять."
+ Text "Оставайтесь с нами, ибо мы будем рассказывать о всех ее будущих успехах, в которых нет смысла сомневаться."
+ Interval 1.3
+ TextColor FF000000
+ Alignment Width
+ Font 3
+ Zorder -5
+}
+
+# Свет
+Element Static
+{
+ Position 117 52 -4
+ Size 200 716
+ Text " "
+ Texture "NewspaperLines"
+ TextureSize 128 8
+ State Normal 76 0 126 0 126 716 76 716
+ Filter Screen
+ ZOrder -4
+}
+
+Element Static
+{
+ Position 713 52 -4
+ Size 200 716
+ Text " "
+ Texture "NewspaperLines"
+ TextureSize 128 8
+ State Normal 76 0 126 0 126 716 76 716
+ Filter Screen
+ ZOrder -4
+}
+
+# Тень
+Element Static
+{
+ Position 109 52 -3
+ Size 32 716
+ Text " "
+ Texture "NewspaperLines"
+ TextureSize 128 8
+ State Normal 44 0 76 0 76 716 44 716
+ Filter Mul
+ ZOrder -3
+}
+
+Element Static
+{
+ Position 0 0 -4
+ Size 1024 48
+ Text "Щелкните мышкой или нажмите любую клавишу..."
+ TextColor (255,255,72,255)
+ Alignment Center
+ Font 2
+ ZOrder -4
+ Interrupt 1
+}
+
+
+

@@ -1,0 +1,366 @@
+ScreenWidth 1024
+
+define EL_HELP_CANCEL						270
+define EL_HELP_PREV						271
+define EL_HELP_NEXT						272
+
+Position 0 0 -250
+Size 1024 768
+Color FFFFFFFF
+
+Element Static
+{
+ Position 0 0 0
+ Size 1024 768
+ Text " "
+ Texture "WinBack"
+ TextureSize 64 64
+ State Normal 0 0 1024 0 1024 768 0 768
+}
+
+Element Button ID EL_HELP_CANCEL
+{
+ Position 448 716 -2
+ Size 128 40
+ text " "
+ Texture "MsgButtons"
+ State Normal 0 0 128 0 128 40 0 40
+ State Over 0 40 128 40 128 80 0 80
+ State Pressed 0 80 128 80 128 120 0 120
+ ZOrder -2
+}
+
+#
+# Первая страница
+#
+
+# три верхние
+Element Static
+{
+ Position 54 20 -1
+ Size 80 206
+ Text " "
+ Texture "HelpPage"
+ TextureSize 512 512
+ State Normal 418 2 498 2 498 208 418 208
+ ZOrder -1
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 134 20 -1
+ Size 80 206
+ Text " "
+ Texture "HelpPage"
+ TextureSize 512 512
+ State Normal 418 212 498 212 498 418 418 418
+ ZOrder -1
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 214 20 -1
+ Size 80 206
+ Text " "
+ Texture "HelpPage"
+ TextureSize 512 512
+ State Normal 208 418 208 498 2 498 2 418
+ ZOrder -1
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 294 20 -1
+ Size 30 206
+ Text " "
+ Texture "HelpPage"
+ TextureSize 512 512
+ State Normal 418 422 418 452 212 452 212 422
+ ZOrder -1
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 378 20 -1
+ Size 270 206
+ Text " "
+ Texture "HelpPage1a"
+ TextureSize 512 256
+ State Normal 2 2 272 2 272 208 2 208
+ ZOrder -1
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 700 20 -1
+ Size 234 206
+ Text " "
+ Texture "HelpPage1a"
+ TextureSize 512 256
+ State Normal 276 2 510 2 510 208 276 208
+ ZOrder -1
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 934 20 -1
+ Size 36 206
+ Text " "
+ Texture "HelpPage1a"
+ TextureSize 512 256
+ State Normal 208 212 208 248 2 248 2 212
+ ZOrder -1
+ Interrupt 1
+}
+
+# 4 ниже
+Element Static
+{
+ Position 54 268 -1
+ Size 204 204
+ Text " "
+ Texture "HelpPage"
+ TextureSize 512 512
+ State Normal 2 2 206 2 206 206 2 206
+ ZOrder -1
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 528 268 -1
+ Size 204 204
+ Text " "
+ Texture "HelpPage"
+ TextureSize 512 512
+ State Normal 210 2 414 2 414 206 210 206
+ ZOrder -1
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 54 488 -1
+ Size 204 204
+ Text " "
+ Texture "HelpPage"
+ TextureSize 512 512
+ State Normal 2 210 206 210 206 414 2 414
+ ZOrder -1
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 528 488 -1
+ Size 204 204
+ Text " "
+ Texture "HelpPage"
+ TextureSize 512 512
+ State Normal 210 210 414 210 414 414 210 414
+ ZOrder -1
+ Interrupt 1
+}
+
+# тексты
+Element Static
+{
+ Position 0 224 -2
+ Size 1024 40
+ Text "Меняйте местами соседние фишки, чтобы получился ряд из трех элементов одного цвета."
+ TextColor (255,255,72,255)
+ CharSize 0.7 0.7
+ Alignment Center
+ Font 2
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 272 288 -2
+ Size 252 40
+ Text "К некоторым фишкам прикреплены кристаллы. Уничтожьте фишку, чтобы забрать кристалл."
+ TextColor (255,255,72,255)
+ CharSize 0.64 0.64
+ Font 2
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 740 288 -2
+ Size 252 40
+ Text "Чтобы завершить уровень, Вам необходимо собрать определенное количество кристаллов."
+ TextColor (255,255,72,255)
+ CharSize 0.64 0.64
+ Font 2
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 272 512 -2
+ Size 252 40
+ Text "Вы должны собрать все кристаллы прежде, чем истечет время."
+ TextColor (255,255,72,255)
+ CharSize 0.64 0.64
+ Font 2
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 740 512 -2
+ Size 252 40
+ Text "Ряд из четырех фишек даст Вам бонус."
+ TextColor (255,255,72,255)
+ CharSize 0.64 0.64
+ Font 2
+ Interrupt 1
+}
+
+# кнопки
+Element Button ID EL_HELP_NEXT
+{
+ Position 872 716 -2
+ Size 128 40
+ text " "
+ Texture "HelpButtons"
+ TextureSize 256 128
+ State Normal 128 0 256 0 256 40 128 40
+ State Over 128 40 256 40 256 80 128 80
+ State Pressed 128 80 256 80 256 120 128 120
+ ZOrder -2
+ Interrupt 1
+}
+
+
+#
+# Вторая страница
+#
+
+# Картинки
+Element Static
+{
+ Position 54 20 -1
+ Size 206 206
+ Text " "
+ Texture "HelpPage"
+ TextureSize 512 512
+ State Normal 2 2 208 2 208 208 2 208
+ ZOrder -1
+ Interrupt 2
+}
+
+Element Static
+{
+ Position 54 259 -1
+ Size 206 206
+ Text " "
+ Texture "HelpPage"
+ TextureSize 512 512
+ State Normal 2 212 208 212 208 418 2 418
+ ZOrder -1
+ Interrupt 2
+}
+
+Element Static
+{
+ Position 54 498 -1
+ Size 206 206
+ Text " "
+ Texture "HelpPage"
+ TextureSize 512 512
+ State Normal 212 212 418 212 418 418 212 418
+ ZOrder -1
+ Interrupt 2
+}
+
+Element Static
+{
+ Position 497 20 -1
+ Size 206 206
+ Text " "
+ Texture "HelpPage"
+ TextureSize 512 512
+ State Normal 212 2 418 2 418 208 212 208
+ ZOrder -1
+ Interrupt 2
+}
+
+# текст
+Element Static
+{
+ Position 272 52 -2
+ Size 220 40
+ Text "Ряд из пяти фишек даст Вам мощный бонус."
+ TextColor (255,255,72,255)
+ CharSize 0.64 0.64
+ Font 2
+ Interrupt 2
+}
+
+Element Static
+{
+ Position 272 248 -2
+ Size 220 40
+ Text "Стальные фишки не могут быть уничтожены составлением ряда. Для их уничтожения используйте бонусы и Волшебные Тотемы."
+ TextColor (255,255,72,255)
+ CharSize 0.64 0.64
+ Font 2
+ Interrupt 2
+}
+
+Element Static
+{
+ Position 272 540 -2
+ Size 660 40
+ Text "Некоторые фишки могут быть заперты цепями. Вы не можете двигать их. Чтобы снять цепь, сделайте такую фишку частью ряда из 3, или используйте разрушительный бонус."
+ TextColor (255,255,72,255)
+ CharSize 0.64 0.64
+ Font 2
+ Interrupt 2
+}
+
+Element Static
+{
+ Position 720 50 -2
+ Size 290 40
+ Text "В течение игры вы можете покупать и улучшать Волшебные Тотемы. Эти тотемы обладают разными свойствами. Например, красный – стреляет разрушительными"
+ TextColor (255,255,72,255)
+ CharSize 0.64 0.64
+ Font 2
+ Interrupt 2
+}
+
+Element Static
+{
+ Position 512 226 -2
+ Size 498 40
+ Text "огненными шарами, оранжевый – добавляет время, и т.д. Чтобы высвободить силу тотема, нужно составлять ряды соответствующего цвета один за другим. Например, чтобы выстрелил красный тотем, надо составить ряд из красных фишек, и следующим ходом создать еще один ряд из красных фишек."
+ TextColor (255,255,72,255)
+ CharSize 0.64 0.64
+ Font 2
+ Interrupt 2
+}
+
+Element Button ID EL_HELP_PREV
+{
+ Position 24 716 -2
+ Size 128 40
+ text " "
+ Texture "HelpButtons"
+ TextureSize 256 128
+ State Normal 0 0 128 0 128 40 0 40
+ State Over 0 40 128 40 128 80 0 80
+ State Pressed 0 80 128 80 128 120 0 120
+ ZOrder -2
+ Interrupt 2
+}
+

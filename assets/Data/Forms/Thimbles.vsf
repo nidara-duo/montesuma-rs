@@ -1,0 +1,48 @@
+ScreenWidth 1024
+
+Position 318 0 -60
+Size 664 768
+Color FFFFFFFF
+
+Element Static
+{
+ Position 0 48 -1
+ Size 664 32
+ Text "Bonus Level"
+ TextColor (255,255,128,255)
+ Font 2
+ Alignment Center
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 0 90 -1
+ Size 664 32
+ Text "Round"
+ TextColor (255,255,72,255)
+ Font 2
+ Alignment Center
+ Interrupt 2
+}
+
+Element Static
+{
+ Position 0 128 -1
+ Size 664 32
+ Text "Внимательно следите за перемещениями фишки"
+ TextColor (255,255,72,255)
+ Alignment Center
+}
+
+Element Static
+{
+ Position 0 128 -1
+ Size 664 600
+ Text "Где фишка? Щелкните на дощечке, чтобы проверить."
+ TextColor (255,255,100,255)
+ Alignment Center
+ Interrupt 3
+}
+
+

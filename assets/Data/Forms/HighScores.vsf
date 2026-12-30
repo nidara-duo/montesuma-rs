@@ -1,0 +1,417 @@
+ScreenWidth 1024
+
+define EL_HIGHSCORES_OK						250
+
+Position 16 248 -10
+Size 448 512
+Color FFFFFFFF
+
+Tiling
+{
+ Corners "WinCorners"
+ Sides "WinSides"
+ Background "WinBack"
+ HTile 64 64
+ VTile 64 64
+}
+
+# Заголовок
+Element Static
+{
+ Position 97 -11 -1
+ Size 256 52
+ Text " "
+ Texture "Headers"
+ State Normal 0 0 256 0 256 52 0 52
+ ZOrder -1
+}
+
+Element Static
+{
+ Position 161 8 -2
+ Size 63 20
+ Text " "
+ Texture "Headers"
+ State Normal 157 77 220 77 220 97 157 97
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 224 8 -2
+ Size 63 20
+ Text " "
+ Texture "Headers"
+ State Normal 231 188 231 251 211 251 211 188
+ ZOrder -2
+}
+
+
+
+# Номера
+Element Static
+{
+ Position 40 44 -1
+ Size 40 40
+ Text "1."
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Alignment Right
+ Font 2
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 40 80 -1
+ Size 40 40
+ Text "2."
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Alignment Right
+ Font 2
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 40 116 -1
+ Size 40 40
+ Text "3."
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Alignment Right
+ Font 2
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 40 152 -1
+ Size 40 40
+ Text "4."
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Alignment Right
+ Font 2
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 40 188 -1
+ Size 40 40
+ Text "5."
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Alignment Right
+ Font 2
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 40 224 -1
+ Size 40 40
+ Text "6."
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Alignment Right
+ Font 2
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 40 260 -1
+ Size 40 40
+ Text "7."
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Alignment Right
+ Font 2
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 40 296 -1
+ Size 40 40
+ Text "8."
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Alignment Right
+ Font 2
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 40 332 -1
+ Size 40 40
+ Text "9."
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Alignment Right
+ Font 2
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 40 368 -1
+ Size 40 40
+ Text "10."
+ TextColor (255,255,72,255)
+ Alignment Right
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 1
+}
+
+# Имена
+Element Static
+{
+ Position 88 44 -1
+ Size 360 40
+ Text "Археолог"
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 2
+}
+
+Element Static
+{
+ Position 88 80 -1
+ Size 360 40
+ Text "Исследователь"
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 2
+}
+
+Element Static
+{
+ Position 88 116 -1
+ Size 360 40
+ Text "Хранитель"
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 2
+}
+
+Element Static
+{
+ Position 88 152 -1
+ Size 360 40
+ Text "Искатель"
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 2
+}
+
+Element Static
+{
+ Position 88 188 -1
+ Size 360 40
+ Text "Путешественник"
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 2
+}
+
+Element Static
+{
+ Position 88 224 -1
+ Size 360 40
+ Text "Следопыт"
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 2
+}
+
+Element Static
+{
+ Position 88 260 -1
+ Size 360 40
+ Text "Мудрец"
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 2
+}
+
+Element Static
+{
+ Position 88 296 -1
+ Size 360 40
+ Text "Навигатор"
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 2
+}
+
+Element Static
+{
+ Position 88 332 -1
+ Size 360 40
+ Text "Историк"
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 2
+}
+
+Element Static
+{
+ Position 88 368 -1
+ Size 360 40
+ Text "Новичок"
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 2
+}
+
+# Очки
+Element Static
+{
+ Position 40 44 -1
+ Size 368 40
+ Text "1000000"
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Alignment Right
+ Font 2
+ Interrupt 3
+}
+
+Element Static
+{
+ Position 40 80 -1
+ Size 368 40
+ Text "1000000"
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Alignment Right
+ Font 2
+ Interrupt 3
+}
+
+Element Static
+{
+ Position 40 116 -1
+ Size 368 40
+ Text "1000000"
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Alignment Right
+ Font 2
+ Interrupt 3
+}
+
+Element Static
+{
+ Position 40 152 -1
+ Size 368 40
+ Text "1000000"
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Alignment Right
+ Font 2
+ Interrupt 3
+}
+
+Element Static
+{
+ Position 40 188 -1
+ Size 368 40
+ Text "1000000"
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Alignment Right
+ Font 2
+ Interrupt 3
+}
+
+Element Static
+{
+ Position 40 224 -1
+ Size 368 40
+ Text "1000000"
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Alignment Right
+ Font 2
+ Interrupt 3
+}
+
+Element Static
+{
+ Position 40 260 -1
+ Size 368 40
+ Text "1000000"
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Alignment Right
+ Font 2
+ Interrupt 3
+}
+
+Element Static
+{
+ Position 40 296 -1
+ Size 368 40
+ Text "1000000"
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Alignment Right
+ Font 2
+ Interrupt 3
+}
+
+Element Static
+{
+ Position 40 332 -1
+ Size 368 40
+ Text "1000000"
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Alignment Right
+ Font 2
+ Interrupt 3
+}
+
+Element Static
+{
+ Position 40 368 -1
+ Size 368 40
+ Text "1000000"
+ TextColor (255,255,72,255)
+ CharSize 0.8 0.8
+ Alignment Right
+ Font 2
+ Interrupt 3
+}
+
+
+# OK
+Element Button ID EL_HIGHSCORES_OK
+{
+ Position 160 432 -1
+ Size 128 40
+ text " "
+ Texture "MsgButtons"
+ State Normal 0 0 128 0 128 40 0 40
+ State Over 0 40 128 40 128 80 0 80
+ State Pressed 0 80 128 80 128 120 0 120
+ ZOrder -1
+}
+

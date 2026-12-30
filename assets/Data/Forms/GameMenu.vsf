@@ -1,0 +1,139 @@
+ScreenWidth 1024
+
+define EL_GAMEMENU_RESUME		160
+define EL_GAMEMENU_EXIT			161
+define EL_GAMEMENU_OPTIONS		162
+
+Position 426 160 -150
+Size 448 384
+Color FFFFFFFF
+
+Tiling
+{
+ Corners "WinCorners"
+ Sides "WinSides"
+ Background "WinBack"
+ HTile 64 64
+ VTile 64 64
+}
+
+# Resume Game
+Element Static
+{
+ Position 68 68 -1
+ Size 240 72
+ Text " "
+ Texture "ButtonsRedLongBase"
+ State Normal 0 90 240 90 240 162 0 162
+ ZOrder -1
+}
+
+Element Static
+{
+ Position 308 68 -1
+ Size 72 72
+ Text " "
+ Texture "ButtonsRedLongBase"
+ State Normal 112 162 184 162 184 234 112 234
+ ZOrder -1
+}
+
+Element Button ID EL_GAMEMENU_RESUME
+{
+ Position 95 85 -2
+ Size 256 38
+ Text " "
+ Texture "ButSaveResume"
+ State Normal 0 114 256 114 256 152 0 152
+ State Over 0 152 256 152 256 190 0 190
+ State Pressed 0 190 256 190 256 228 0 228
+ ZOrder -2
+}
+
+# Options
+Element Static
+{
+ Position 68 156 -1
+ Size 240 72
+ Text " "
+ Texture "ButtonsRedLongBase"
+ State Normal 0 90 240 90 240 162 0 162
+ ZOrder -1
+}
+
+Element Static
+{
+ Position 308 156 -1
+ Size 72 72
+ Text " "
+ Texture "ButtonsRedLongBase"
+ State Normal 112 162 184 162 184 234 112 234
+ ZOrder -1
+}
+
+Element Button ID EL_GAMEMENU_OPTIONS
+{
+ Position 95 173 -2
+ Size 256 38
+ Text " "
+ Texture "ButStartOptions"
+ State Normal 0 254 1 254 1 255 0 255
+ State Over 0 112 256 112 256 150 0 150
+ State Pressed 0 150 256 150 256 188 0 188
+ ZOrder -2
+}
+
+# Save and Exit
+Element Static
+{
+ Position 68 244 -1
+ Size 240 72
+ Text " "
+ Texture "ButtonsRedLongBase"
+ State Normal 0 90 240 90 240 162 0 162
+ ZOrder -1
+}
+
+Element Static
+{
+ Position 308 244 -1
+ Size 72 72
+ Text " "
+ Texture "ButtonsRedLongBase"
+ State Normal 112 162 184 162 184 234 112 234
+ ZOrder -1
+}
+
+Element Button ID EL_GAMEMENU_EXIT
+{
+ Position 95 261 -2
+ Size 256 38
+ Text " "
+ Texture "ButSaveResume"
+ State Normal 0 0 256 0 256 38 0 38
+ State Over 0 38 256 38 256 76 0 76
+ State Pressed 0 76 256 76 256 114 0 114
+ ZOrder -2
+}
+
+# заголовок
+Element Static
+{
+ Position 97 -11 -1
+ Size 256 52
+ Text " "
+ Texture "Headers"
+ State Normal 0 0 256 0 256 52 0 52
+ ZOrder -1
+}
+
+Element Static
+{
+ Position 161 8 -2
+ Size 118 20
+ Text " "
+ Texture "Headers"
+ State Normal 137 55 255 55 255 75 137 75
+ ZOrder -2
+}
+

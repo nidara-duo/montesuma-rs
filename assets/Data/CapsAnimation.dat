@@ -1,0 +1,87 @@
+TextureSize 256 256
+Frame 0 0 0 78 78
+Track (0)
+
+TextureSize 256 256
+Frame 0 80 0 158 78
+Track (0)
+
+TextureSize 256 256
+Frame 0 160 0 238 78
+Track (0)
+
+TextureSize 256 256
+Frame 0 0 80 78 158
+Track (0)
+
+TextureSize 256 256
+Frame 0 80 80 158 158
+Track (0)
+
+TextureSize 256 256
+Frame 0 160 80 238 158
+Track (0)
+
+TextureSize 256 256
+Frame 0 0 160 78 238
+Track (0)
+
+TextureSize 256 256
+Frame 0 80 160 158 238
+Track (0)
+
+
+# mem
+
+TextureSize 256 256
+Frame 0 0 0 84 84
+Frame 1 84 0 168 84
+Frame 2 168 0 252 84
+Track (0 1 2)
+
+TextureSize 256 256
+Frame 0 0 84 84 168
+Frame 1 84 84 168 168
+Frame 2 168 84 252 168
+Track (0 1 2)
+
+TextureSize 256 256
+Frame 0 0 168 84 252
+Frame 1 84 168 168 252
+Frame 2 168 168 252 252
+Track (0 1 2)
+
+TextureSize 256 256
+Frame 0 0 0 84 84
+Frame 1 84 0 168 84
+Frame 2 168 0 252 84
+Track (0 1 2)
+
+TextureSize 256 256
+Frame 0 0 84 84 168
+Frame 1 84 84 168 168
+Frame 2 168 84 252 168
+Track (0 1 2)
+
+TextureSize 256 256
+Frame 0 0 168 84 252
+Frame 1 84 168 168 252
+Frame 2 168 168 252 252
+Track (0 1 2)
+
+TextureSize 256 256
+Frame 0 0 0 84 84
+Frame 1 84 0 168 84
+Frame 2 168 0 252 84
+Track (0 1 2)
+
+TextureSize 256 256
+Frame 0 0 84 84 168
+Frame 1 84 84 168 168
+Frame 2 168 84 252 168
+Track (0 1 2)
+
+TextureSize 256 256
+Frame 0 0 168 84 252
+Frame 1 84 168 168 252
+Track (0 1)

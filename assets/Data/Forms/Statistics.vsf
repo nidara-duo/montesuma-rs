@@ -1,0 +1,330 @@
+ScreenWidth 1024
+
+define EL_STATISTICS_CONTINUE				20
+
+Position 332 32 -30
+Size 640 704
+Color FFFFFFFF
+
+Tiling
+{
+ Corners "WinCorners"
+ Sides "WinSides"
+ Background "WinBack"
+ HTile 64 64
+ VTile 64 64
+}
+
+
+Element Static
+{
+ Position 193 -11 -1
+ Size 256 52
+ Text " "
+ Texture "Headers"
+ State Normal 0 0 256 0 256 52 0 52
+ ZOrder -1
+}
+
+Element Static
+{
+ Position 237 8 -2
+ Size 166 20
+ Text " "
+ Texture "Headers"
+ State Normal 253 79 253 245 233 245 233 79
+ ZOrder -2
+}
+
+# Continue
+Element Button ID EL_STATISTICS_CONTINUE
+{
+ Position 256 613 -4
+ Size 128 40
+ text " "
+ Texture "MsgButtons"
+ State Normal 0 0 128 0 128 40 0 40
+ State Over 0 40 128 40 128 80 0 80
+ State Pressed 0 80 128 80 128 120 0 120
+ ZOrder -4
+ Interrupt 0
+}
+
+Element Static
+{
+ Position 0 66 -1
+ Size 316 48
+ Text "Счет уровня:"
+ TextColor (255,255,72,255)
+ Alignment Right
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 324 66 -1
+ Size 252 48
+ Text " "
+ TextColor (255,255,160,255)
+ Alignment Left
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 2
+}
+
+Element Static
+{
+ Position 0 114 -1
+ Size 316 48
+ Text "Бонус за время:"
+ TextColor (255,255,72,255)
+ Alignment Right
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 3
+}
+
+Element Static
+{
+ Position 324 114 -1
+ Size 252 48
+ Text " "
+ TextColor (255,255,160,255)
+ Alignment Left
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 4
+}
+
+Element Static
+{
+ Position 0 162 -1
+ Size 316 48
+ Text "Время прохождения:"
+ TextColor (255,255,72,255)
+ Alignment Right
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 5
+}
+
+Element Static
+{
+ Position 324 162 -1
+ Size 252 48
+ Text " "
+ TextColor (255,255,160,255)
+ Alignment Left
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 6
+}
+
+Element Static
+{
+ Position 0 240 -1
+ Size 320 48
+ Text "Лучший счет"
+ TextColor (255,255,72,255)
+ Alignment Center
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 7
+}
+
+Element Static
+{
+ Position 0 276 -1
+ Size 320 48
+ Text "0"
+ TextColor (255,255,160,255)
+ Alignment Center
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 8
+}
+
+Element Static
+{
+ Position 0 312 -1
+ Size 320 48
+ Text "expert"
+ TextColor (255,200,72,255)
+ Alignment Center
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 9
+}
+
+Element Static
+{
+ Position 320 240 -1
+ Size 320 48
+ Text "Лучшее время"
+ TextColor (255,255,72,255)
+ Alignment Center
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 10
+}
+
+Element Static
+{
+ Position 320 276 -1
+ Size 320 48
+ Text "0"
+ TextColor (255,255,160,255)
+ Alignment Center
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 11
+}
+
+Element Static
+{
+ Position 320 312 -1
+ Size 320 48
+ Text "expert"
+ TextColor (255,200,72,255)
+ Alignment Center
+ CharSize 0.8 0.8
+ Font 2
+ Interrupt 12
+}
+
+#
+Element Static
+{
+ Position 320 394 -1
+ Size 320 48
+ Text "     На уровне           Всего"
+ TextColor (255,255,72,255)
+ Alignment Left
+ Interrupt 13
+}
+
+# названия
+Element Static
+{
+ Position 64 426 -1
+ Size 256 48
+ Text "Лучшее комбо"
+ TextColor (255,255,72,255)
+ Alignment Left
+ Interrupt 100
+}
+
+Element Static
+{
+ Position 64 458 -1
+ Size 256 48
+ Text "Уничтожено фишек"
+ TextColor (255,255,72,255)
+ Alignment Left
+ Interrupt 101
+}
+
+Element Static
+{
+ Position 64 490 -1
+ Size 256 48
+ Text "Использовано волшебных Тотемов"
+ TextColor (255,255,72,255)
+ Alignment Left
+ Interrupt 102
+}
+
+Element Static
+{
+ Position 64 522 -1
+ Size 256 48
+ Text "Использовано бонусов"
+ TextColor (255,255,72,255)
+ Alignment Left
+ Interrupt 103
+}
+
+# on level
+Element Static
+{
+ Position 256 426 -1
+ Size 256 48
+ Text "0"
+ TextColor (255,255,120,255)
+ Alignment Center
+ Interrupt 200
+}
+
+Element Static
+{
+ Position 256 458 -1
+ Size 256 48
+ Text "0"
+ TextColor (255,255,120,255)
+ Alignment Center
+ Interrupt 201
+}
+
+Element Static
+{
+ Position 256 490 -1
+ Size 256 48
+ Text "0"
+ TextColor (255,255,120,255)
+ Alignment Center
+ Interrupt 202
+}
+
+Element Static
+{
+ Position 256 522 -1
+ Size 256 48
+ Text "0"
+ TextColor (255,255,120,255)
+ Alignment Center
+ Interrupt 203
+}
+
+# total
+Element Static
+{
+ Position 384 426 -1
+ Size 256 48
+ Text "0"
+ TextColor (255,255,160,255)
+ Alignment Center
+ Interrupt 300
+}
+
+Element Static
+{
+ Position 384 458 -1
+ Size 256 48
+ Text "0"
+ TextColor (255,255,160,255)
+ Alignment Center
+ Interrupt 301
+}
+
+Element Static
+{
+ Position 384 490 -1
+ Size 256 48
+ Text "0"
+ TextColor (255,255,160,255)
+ Alignment Center
+ Interrupt 302
+}
+
+Element Static
+{
+ Position 384 522 -1
+ Size 256 48
+ Text "0"
+ TextColor (255,255,160,255)
+ Alignment Center
+ Interrupt 303
+}
+

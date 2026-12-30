@@ -1,0 +1,631 @@
+ScreenWidth 1024
+
+Position 0 0 -30
+Size 1024 768
+Color FFFFFFFF
+
+define EL_QUESTPANEL_HINT	10
+define EL_QUESTPANEL_MENU	11
+define EL_QUESTPANEL_SHUFFLE1	12
+define EL_QUESTPANEL_SHUFFLE2	13
+
+# Панель
+
+Element Static
+{
+ Position 0 8 0
+ Size 296 254
+ Texture "PanelQuest"
+ TextureSize 1024 256
+ State Normal 4 0 300 0 300 254 4 254
+ Filter Mul
+}
+
+Element Static
+{
+ Position 0 262 0
+ Size 296 254
+ Texture "PanelQuest"
+ TextureSize 1024 256
+ State Normal 304 1 600 1 600 255 304 255
+ Filter Mul
+}
+
+Element Static
+{
+ Position 0 516 0
+ Size 296 252
+ Texture "PanelQuest"
+ TextureSize 1024 256
+ State Normal 604 1 900 1 900 253 604 253
+ Filter Mul
+}
+
+#
+# Нормальные элементы панели
+#
+Element Static
+{
+ Position 0 12 -0.1
+ Size 248 200
+ ZOrder -1
+ Texture "PanelNormal"
+ TextureSize 256 512
+ State Normal 4 0 252 0 252 200 4 200
+}
+
+Element Static
+{
+ Position 0 243 -0.1
+ Size 248 168
+ ZOrder -1
+ Texture "PanelNormal"
+ TextureSize 256 512
+ State Normal 4 200 252 200 252 368 4 368
+}
+
+Element Static
+{
+ Position 10 654 -0.1
+ Size 256 114
+ ZOrder -1
+ Texture "PanelNormal"
+ TextureSize 256 512
+ State Normal 0 368 256 368 256 482 0 482
+}
+
+Element Static
+{
+ Position 46 166 -0.1
+ Size 104 48
+ Text "Счет:"
+ CharSize 0.92 0.92
+ TextColor (255,255,74,255)
+ ZOrder -1
+ Font 2
+}
+
+Element Static
+{
+ Position 38 252 -0.1
+ Size 128 48
+ Text "Сброс:"
+ CharSize 0.92 0.92
+ TextColor (255,255,74,255)
+ ZOrder -1
+ Font 2
+}
+
+#
+# Кнопки
+#
+Element Button ID EL_QUESTPANEL_HINT
+{
+ Position 108 300 -0.2
+ Size 108 108
+ ZOrder -2
+ Texture "PanelGlass"
+ State Normal 0 140 108 140 108 248 0 248
+ State Pressed 0 140 108 140 108 248 0 248
+ State Over 108 140 216 140 216 248 108 248
+ Filter Add
+ Interrupt 1
+}
+
+Element Checkbox
+{
+ Position 108 320 -0.1
+ Size 104 56
+ ZOrder -1
+ Texture "HintMenu"
+ TextureSize 128 256
+ State Normal 120 0 120 0 120 0 120 0
+ State Disabled 0 0 104 0 104 56 0 56
+ State PressedDisabled 0 56 104 56 104 112 0 112
+ Interrupt 2
+}
+
+Element Button ID EL_QUESTPANEL_MENU
+{
+ Position 80 698 -0.2
+ Size 128 68
+ ZOrder -2
+ Texture "HintMenu"
+ TextureSize 128 256
+ State Normal 120 0 120 0 120 0 120 0
+ State Pressed 0 112 128 112 128 180 0 180
+ State Over 0 180 128 180 128 248 0 248
+}
+
+#
+# Заполнение таймера
+#
+Element Static
+{
+ Position 50 30 -0.2
+ Size 128 128
+ ZOrder -2
+ Color 40FFFFFF
+ Texture "ClockFilling"
+ TextureSize 128 128
+ State Normal 0 0 64 0 64 64 0 64
+ Filter Screen
+ Interrupt 3
+}
+
+Element Static
+{
+ Position 50 30 -0.2
+ Size 128 128
+ ZOrder -2
+ Color 40FFFFFF
+ Texture "ClockFilling"
+ TextureSize 128 128
+ State Normal 0 64 64 64 64 128 0 128
+ Filter Screen
+ Interrupt 3
+}
+
+Element Static
+{
+ Position 50 30 -0.2
+ Size 128 128
+ ZOrder -2
+ Color 40FFFFFF
+ Texture "ClockFilling"
+ TextureSize 128 128
+ State Normal 64 64 128 64 128 128 64 128
+ Filter Screen
+ Interrupt 3
+}
+
+Element Static
+{
+ Position 50 30 -0.2
+ Size 128 128
+ ZOrder -2
+ Color 40FFFFFF
+ Texture "ClockFilling"
+ TextureSize 128 128
+ State Normal 64 0 128 0 128 64 64 64
+ Filter Screen
+ Interrupt 3
+}
+
+
+#
+# Стрелки и часы
+#
+# Часовая стрелка
+Element Static
+{
+ Position 100 49 -0.3
+ Size 24 56
+ ZOrder -3
+ Texture "PanelGlass"
+ State Normal 140 0 164 0 164 56 140 56
+ Filter Mul
+}
+
+# Тень стрелки
+Element Static
+{
+ Position 100 58 -0.4
+ Size 24 76
+ ZOrder -4
+ Texture "PanelGlass"
+ State Normal 164 0 188 0 188 76 164 76
+ Filter Mul
+ Interrupt 4
+}
+
+# Стрелка
+Element Static
+{
+ Position 102 56 -0.5
+ Size 24 76
+ ZOrder -5
+ Texture "PanelGlass"
+ State Normal 188 0 212 0 212 76 188 76
+ Filter Mul
+ Interrupt 5
+}
+
+# Стекло
+Element Static
+{
+ Position 44 24 -0.6
+ Size 140 140
+ ZOrder -6
+ Texture "PanelGlass"
+ State Normal 0 0 140 0 140 140 0 140
+ Filter Screen
+ Interrupt 8
+}
+
+Element Static
+{
+ Position 44 24 -0.6
+ Size 140 140
+ ZOrder -6
+ Color (255,32,32,255)
+ Texture "PanelGlass"
+ State Normal 0 0 140 0 140 140 0 140
+ Filter Screen
+ Interrupt 8
+}
+
+#
+# Счет
+Element Static
+{
+ Position 0 208 -0.1
+ Size 272 40
+ ZOrder -1
+ Text "1075382"
+ TextColor (255,255,82,255)
+ Alignment Center
+ Font 2
+ Interrupt 6
+}
+
+#
+# Жизни
+Element Static
+{
+ Position 160 256 -0.1
+ Size 80 40
+ ZOrder -1
+ Text "2"
+ TextColor (255,255,82,0)
+ Font 2
+ Alignment Left
+ Interrupt 7
+}
+
+#
+# Подсказчик
+Element Static
+{
+ Position 32 226 -0.3
+ Size 256 256
+ ZOrder -3
+ Text "0"
+ Font 2
+ TextColor (255,255,64,255)
+ Alignment Center
+ Texture "MsgButtons"
+ Color (200,200,255,255)
+ State Normal 0 0 256 0 256 256 0 256
+ Filter Add
+ Interrupt 9
+}
+
+
+#
+# Hint Tip
+#
+Element Static
+{
+ Position 48 200 -12
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 0 0 32 0 32 32 0 32
+ ZOrder -12
+ Interrupt 15
+}
+
+Element Static
+{
+ Position 80 200 -12
+ Size 160 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 256 0 256 160 224 160 224 0
+ ZOrder -12
+ Interrupt 15
+}
+
+Element Static
+{
+ Position 240 200 -12
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 32 0 64 0 64 32 32 32
+ ZOrder -12
+ Interrupt 15
+}
+
+Element Static
+{
+ Position 48 232 -12
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 128 0 160 0 160 32 128 32
+ ZOrder -12
+ Interrupt 15
+}
+
+Element Static
+{
+ Position 240 232 -12
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 160 0 192 0 192 32 160 32
+ ZOrder -12
+ Interrupt 15
+}
+
+Element Static
+{
+ Position 48 264 -12
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 64 0 96 0 96 32 64 32
+ ZOrder -12
+ Interrupt 15
+}
+
+Element Static
+{
+ Position 80 264 -12
+ Size 160 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 224 0 224 160 192 160 192 0
+ ZOrder -12
+ Interrupt 15
+}
+
+Element Static
+{
+ Position 240 264 -12
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 96 0 128 0 128 32 96 32
+ ZOrder -12
+ Interrupt 15
+}
+
+Element Static
+{
+ Position 64 216 -11
+ Size 192 64
+ Text " "
+ Texture "Back64"
+ TextureSize 64 64
+ State Normal 0 0 192 0 192 64 0 64
+ Filter Mul
+ ZOrder -11
+ Interrupt 15
+}
+
+Element Checkbox
+{
+ Position 64 216 -12
+ Size 192 32
+ Text "Щелкните здесь,"
+ Text "для подсказки"
+ TextColor (255,255,72,255)
+ Alignment Center
+ Texture "ButStartOptions"
+ State Normal 82 254 83 254 83 255 82 255
+ State Pressed 82 254 83 254 83 255 82 255
+ State Disabled 82 254 83 254 83 255 82 255
+ State PressedDisabled 82 254 83 254 83 255 82 255
+ TextState Pressed (255,255,72,255)
+ TextState Disabled (255,255,72,255)
+ TextState PressedDisabled (255,72,72,255)
+ ZOrder -12
+ Interrupt 105
+}
+
+Element Static
+{
+ Position 140 277 -13
+ Size 40 64
+ Text " "
+ Texture "ButStartOptions"
+ State Normal 0 190 40 190 40 254 0 254
+ ZOrder -13
+ Interrupt 15
+}
+
+#
+# Шафлы
+#
+Element Button ID EL_QUESTPANEL_SHUFFLE1
+{
+ Position 116 250 -0.1
+ Size 52 54
+ Texture "Headers"
+ State Normal 170 128 222 128 222 182 170 182
+ State Over 170 130 222 130 222 184 170 184
+ State Pressed 170 128 222 128 222 182 170 182
+ ZOrder -1
+ Interrupt 200
+}
+
+Element Button ID EL_QUESTPANEL_SHUFFLE2
+{
+ Position 172 250 -0.1
+ Size 52 54
+ Texture "Headers"
+ State Normal 170 128 222 128 222 182 170 182
+ State Over 170 130 222 130 222 184 170 184
+ State Pressed 170 128 222 128 222 182 170 182
+ ZOrder -1
+ Interrupt 200
+}
+
+#
+# Подсказка к шафлам
+#
+Element Static
+{
+ Position 48 128 -12
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 0 0 32 0 32 32 0 32
+ ZOrder -12
+ Interrupt 201
+}
+
+Element Static
+{
+ Position 80 128 -12
+ Size 160 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 256 0 256 160 224 160 224 0
+ ZOrder -12
+ Interrupt 201
+}
+
+Element Static
+{
+ Position 240 128 -12
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 32 0 64 0 64 32 32 32
+ ZOrder -12
+ Interrupt 201
+}
+
+Element Static
+{
+ Position 48 160 -12
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 128 0 160 0 160 32 128 32
+ ZOrder -12
+ Interrupt 201
+}
+
+Element Static
+{
+ Position 240 160 -12
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 160 0 192 0 192 32 160 32
+ ZOrder -12
+ Interrupt 201
+}
+
+Element Static
+{
+ Position 48 192 -12
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 64 0 96 0 96 32 64 32
+ ZOrder -12
+ Interrupt 201
+}
+
+Element Static
+{
+ Position 80 192 -12
+ Size 160 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 224 0 224 160 192 160 192 0
+ ZOrder -12
+ Interrupt 201
+}
+
+Element Static
+{
+ Position 240 192 -12
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 96 0 128 0 128 32 96 32
+ ZOrder -12
+ Interrupt 201
+}
+
+Element Static
+{
+ Position 64 144 -11
+ Size 192 64
+ Text " "
+ Texture "Back64"
+ TextureSize 64 64
+ State Normal 0 0 192 0 192 64 0 64
+ Filter Mul
+ ZOrder -11
+ Interrupt 201
+}
+
+Element Checkbox
+{
+ Position 64 144 -12
+ Size 192 32
+ Text "Щелкните значок"
+ Text "для сброса поля"
+ TextColor (255,255,72,255)
+ Alignment Center
+ Texture "ButStartOptions"
+ State Normal 82 254 83 254 83 255 82 255
+ State Pressed 82 254 83 254 83 255 82 255
+ State Disabled 82 254 83 254 83 255 82 255
+ State PressedDisabled 82 254 83 254 83 255 82 255
+ TextState Pressed (255,255,72,255)
+ TextState Disabled (255,255,72,255)
+ TextState PressedDisabled (255,72,72,255)
+ ZOrder -12
+ Interrupt 203
+}
+
+Element Static
+{
+ Position 122 205 -13
+ Size 40 64
+ Text " "
+ Texture "ButStartOptions"
+ State Normal 0 190 40 190 40 254 0 254
+ ZOrder -13
+ Interrupt 202
+}
+
+Element Static
+{
+ Position 178 205 -13
+ Size 40 64
+ Text " "
+ Texture "ButStartOptions"
+ State Normal 0 190 40 190 40 254 0 254
+ ZOrder -13
+ Interrupt 202
+}
+
+
+
+

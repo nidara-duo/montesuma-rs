@@ -1,0 +1,282 @@
+ScreenWidth 1024
+
+define EL_OPTIONS_OK					230
+define EL_OPTIONS_SOUND					231
+define EL_OPTIONS_MUSIC					232
+define EL_OPTIONS_FULLSCREEN				233
+define EL_OPTIONS_HIGHQUALITY				234
+define EL_OPTIONS_TRUECOLOR				235
+define EL_OPTIONS_WIDESCREEN				236
+
+Position 22 264 -170
+Size 576 448
+Color FFFFFFFF
+
+Tiling
+{
+ Corners "WinCorners"
+ Sides "WinSides"
+ Background "WinBack"
+ HTile 64 64
+ VTile 64 64
+}
+
+Element Static
+{
+ Position 161 -11 -1
+ Size 256 52
+ Text " "
+ Texture "Headers"
+ State Normal 0 0 256 0 256 52 0 52
+ ZOrder -1
+}
+
+Element Static
+{
+ Position 211 8 -2
+ Size 154 20
+ Text " "
+ Texture "Headers"
+ State Normal 1 77 155 77 155 97 1 97
+ ZOrder -2
+}
+
+# Sound
+Element Static
+{
+ Position 0 42 -1
+ Size 576 48
+ Text "Громкость звука"
+ TextColor (255,255,72,255)
+ Alignment Center
+ Font 2
+}
+
+Element Static
+{
+ Position 80 91 -1
+ Size 30 38
+ Text " "
+ Texture "RollerBase"
+ TextureSize 32 128
+ State Normal 0 0 30 0 30 38 0 38
+ ZOrder -1
+}
+
+Element Static
+{
+ Position 110 91 -1
+ Size 352 38
+ Text " "
+ Texture "RollerBase"
+ TextureSize 32 128
+ State Normal 0 76 352 76 352 114 0 114
+ ZOrder -1
+}
+
+Element Static
+{
+ Position 462 91 -1
+ Size 30 38
+ Text " "
+ Texture "RollerBase"
+ TextureSize 32 128
+ State Normal 2 38 32 38 32 76 2 76
+ ZOrder -1
+}
+
+Element Scroller ID EL_OPTIONS_SOUND
+{
+ Position 83 83 -2
+ Size 409 54
+ ScrollerSize 48 54
+ WidthFactor 0.83129584352
+ Texture "Headers"
+ State Normal 1 182 2 182 2 183 1 183
+ State Scroller 76 100 124 100 124 154 76 154
+ ZOrder -2
+ Interrupt 1
+}
+
+# Music
+Element Static
+{
+ Position 0 136 -1
+ Size 576 48
+ Text "Громкость музыки"
+ TextColor (255,255,72,255)
+ Alignment Center
+ Font 2
+}
+
+Element Static
+{
+ Position 80 184 -1
+ Size 30 38
+ Text " "
+ Texture "RollerBase"
+ TextureSize 32 128
+ State Normal 0 0 30 0 30 38 0 38
+ ZOrder -1
+}
+
+Element Static
+{
+ Position 110 184 -1
+ Size 352 38
+ Text " "
+ Texture "RollerBase"
+ TextureSize 32 128
+ State Normal 0 76 352 76 352 114 0 114
+ ZOrder -1
+}
+
+Element Static
+{
+ Position 462 184 -1
+ Size 30 38
+ Text " "
+ Texture "RollerBase"
+ TextureSize 32 128
+ State Normal 2 38 32 38 32 76 2 76
+ ZOrder -1
+}
+
+Element Scroller ID EL_OPTIONS_MUSIC
+{
+ Position 83 176 -2
+ Size 409 54
+ ScrollerSize 48 54
+ WidthFactor 0.83129584352
+ Texture "Headers"
+ State Normal 1 182 2 182 2 183 1 183
+ State Scroller 76 100 124 100 124 154 76 154
+ ZOrder -2
+ Interrupt 2
+}
+
+# Fullscreen
+Element Checkbox ID EL_OPTIONS_FULLSCREEN
+{
+ Position 84 245 -1
+ Size 38 40
+ Text "-на весь экран"
+ TextColor(255,255,72,255)
+ CharSize 0.78 0.78
+ Alignment Left
+ SpecialNoteWidth 256
+ NoteShift 42 0 0
+ Font 2
+ Texture "Headers"
+ State Normal 0 100 38 100 38 140 0 140
+ State Over 0 100 38 100 38 140 0 140
+ State Pressed 38 100 76 100 76 140 38 140
+ State OverPressed 38 100 76 100 76 140 38 140
+ State Disabled 0 140 38 140 38 180 0 180
+ State PressedDisabled 38 140 76 140 76 180 38 180
+ TextState Over (255,255,120,255)
+ TextState Pressed (255,255,72,255)
+ TextState OverPressed (255,255,120,255)
+ TextState Disabled (160,160,160,160)
+ TextState PressedDisabled (160,160,160,160)
+ ZOrder -1
+ Interrupt 3
+}
+
+# High Quality
+Element Checkbox ID EL_OPTIONS_HIGHQUALITY
+{
+ Position 287 245 -1
+ Size 38 40
+ Text "-высокое качество"
+ TextColor(255,255,72,255)
+ CharSize 0.78 0.78
+ Alignment Left
+ SpecialNoteWidth 256
+ NoteShift 42 0 0
+ Font 2
+ Texture "Headers"
+ State Normal 0 100 38 100 38 140 0 140
+ State Over 0 100 38 100 38 140 0 140
+ State Pressed 38 100 76 100 76 140 38 140
+ State OverPressed 38 100 76 100 76 140 38 140
+ State Disabled 0 140 38 140 38 180 0 180
+ State PressedDisabled 38 140 76 140 76 180 38 180
+ TextState Over (255,255,120,255)
+ TextState Pressed (255,255,72,255)
+ TextState OverPressed (255,255,120,255)
+ TextState Disabled (160,160,160,160)
+ TextState PressedDisabled (160,160,160,160)
+ ZOrder -1
+ Interrupt 4
+}
+
+# True color
+Element Checkbox ID EL_OPTIONS_TRUECOLOR
+{
+ Position 84 307 -1
+ Size 38 40
+ Text "-лучший цвет"
+ TextColor(255,255,72,255)
+ CharSize 0.78 0.78
+ Alignment Left
+ SpecialNoteWidth 256
+ NoteShift 42 0 0
+ Font 2
+ Texture "Headers"
+ State Normal 0 100 38 100 38 140 0 140
+ State Over 0 100 38 100 38 140 0 140
+ State Pressed 38 100 76 100 76 140 38 140
+ State OverPressed 38 100 76 100 76 140 38 140
+ State Disabled 0 140 38 140 38 180 0 180
+ State PressedDisabled 38 140 76 140 76 180 38 180
+ TextState Over (255,255,120,255)
+ TextState Pressed (255,255,72,255)
+ TextState OverPressed (255,255,120,255)
+ TextState Disabled (160,160,160,160)
+ TextState PressedDisabled (160,160,160,160)
+ ZOrder -1
+ Interrupt 5
+}
+
+# Wide screen
+Element Checkbox ID EL_OPTIONS_WIDESCREEN
+{
+ Position 287 307 -1
+ Size 38 40
+ Text "-широкий экран"
+ TextColor(255,255,72,255)
+ CharSize 0.78 0.78
+ Alignment Left
+ SpecialNoteWidth 256
+ NoteShift 42 0 0
+ Font 2
+ Texture "Headers"
+ State Normal 0 100 38 100 38 140 0 140
+ State Over 0 100 38 100 38 140 0 140
+ State Pressed 38 100 76 100 76 140 38 140
+ State OverPressed 38 100 76 100 76 140 38 140
+ State Disabled 0 140 38 140 38 180 0 180
+ State PressedDisabled 38 140 76 140 76 180 38 180
+ TextState Over (255,255,120,255)
+ TextState Pressed (255,255,72,255)
+ TextState OverPressed (255,255,120,255)
+ TextState Disabled (160,160,160,160)
+ TextState PressedDisabled (160,160,160,160)
+ ZOrder -1
+ Interrupt 6
+}
+
+# ok
+Element Button ID EL_OPTIONS_OK
+{
+ Position 224 364 -1
+ Size 128 40
+ text " "
+ Texture "MsgButtons"
+ State Normal 0 0 128 0 128 40 0 40
+ State Over 0 40 128 40 128 80 0 80
+ State Pressed 0 80 128 80 128 120 0 120
+ ZOrder -1
+}
+

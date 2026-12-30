@@ -1,0 +1,380 @@
+ScreenWidth 1024
+
+define EL_PROFILE_OK						180
+define EL_PROFILE_CANCEL					181
+define EL_PROFILE_DELETE					182
+define EL_PROFILE_UP						183
+define EL_PROFILE_DOWN						184
+define EL_PROFILE_PROFILE1					185
+define EL_PROFILE_PROFILE2					186
+define EL_PROFILE_PROFILE3					187
+define EL_PROFILE_PROFILE4					188
+define EL_PROFILE_PROFILE5					189
+define EL_PROFILE_PROFILE6					190
+
+Position 16 240 -10
+Size 448 512
+Color FFFFFFFF
+
+Tiling
+{
+ Corners "WinCorners"
+ Sides "WinSides"
+ Background "WinBack"
+ HTile 64 64
+ VTile 64 64
+}
+
+Element Static
+{
+ Position 97 -11 -1
+ Size 256 52
+ Text " "
+ Texture "Headers"
+ State Normal 0 0 256 0 256 52 0 52
+ ZOrder -1
+}
+
+Element Static
+{
+ Position 161 8 -2
+ Size 126 20
+ Text " "
+ Texture "Headers"
+ State Normal 1 55 127 55 127 75 1 75
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 64 48 -1
+ Size 320 32
+ Text "Выберите игрока"
+ TextColor (255,255,96,255)
+ Alignment Center
+ Font 2
+}
+
+#
+# Внутренняя рамка
+#
+Element Static
+{
+ Position 64 96 -2
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 0 0 32 0 32 32 0 32
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 96 96 -2
+ Size 256 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 256 0 256 256 224 256 224 0
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 352 96 -2
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 32 0 64 0 64 32 32 32
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 64 128 -2
+ Size 32 256
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 128 0 160 0 160 256 128 256
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 352 128 -2
+ Size 32 256
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 160 0 192 0 192 256 160 256
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 64 384 -2
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 64 0 96 0 96 32 64 32
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 352 384 -2
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 96 0 128 0 128 32 96 32
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 96 384 -2
+ Size 256 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 224 0 224 256 192 256 192 0
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 80 112 -1
+ Size 288 288
+ Text " "
+ Texture "Back64"
+ TextureSize 64 64
+ State Normal 0 0 288 0 288 288 0 288
+ Filter Mul
+ ZOrder -1
+}
+
+#
+# Кнопки
+#
+# Вверх
+Element Button ID EL_PROFILE_UP
+{
+ Position 318 120 -3
+ Size 40 48
+ Text " "
+ Texture "ButProfiles"
+ State Normal 0 0 40 0 40 48 0 48
+ State Over 40 0 80 0 80 48 40 48
+ State Pressed 80 0 120 0 120 48 80 48
+ ZOrder -3
+}
+
+# Вниз
+Element Button ID EL_PROFILE_DOWN
+{
+ Position 318 302 -3
+ Size 40 48
+ Text " "
+ Texture "ButProfiles"
+ State Normal 0 48 40 48 40 96 0 96
+ State Over 40 48 80 48 80 96 40 96
+ State Pressed 80 48 120 48 120 96 80 96
+ ZOrder -3
+}
+
+# Delete
+Element Static
+{
+ Position 78 358 -3
+ Size 172 42
+ Text " "
+ Texture "ButProfiles"
+ State Normal 80 96 252 96 252 138 80 138
+ ZOrder -3
+}
+
+Element Static
+{
+ Position 250 358 -3
+ Size 120 42
+ Text " "
+ Texture "ButProfiles"
+ State Normal 4 188 124 188 124 230 4 230
+ ZOrder -3
+}
+
+Element Button ID EL_PROFILE_DELETE
+{
+ Position 78 358 -4
+ Size 292 42
+ Picture 82 2 0
+ PictureSize 130 38
+ Text " "
+ Texture "ButProfiles"
+ State Normal 1 254 2 254 2 255 1 255
+ State Over 123 2 253 2 253 40 123 40
+ State Pressed 123 50 253 50 253 88 123 88
+ ZOrder -4
+}
+
+# OK
+Element Button ID EL_PROFILE_OK
+{
+ Position 80 424 -1
+ Size 128 40
+ text " "
+ Texture "MsgButtons"
+ State Normal 0 0 128 0 128 40 0 40
+ State Over 0 40 128 40 128 80 0 80
+ State Pressed 0 80 128 80 128 120 0 120
+ ZOrder -1
+}
+
+# Cancel
+Element Button ID EL_PROFILE_CANCEL
+{
+ Position 240 424 -1
+ Size 128 40
+ text " "
+ Texture "MsgButtons"
+ State Normal 128 0 256 0 256 40 128 40
+ State Over 128 40 256 40 256 80 128 80
+ State Pressed 128 80 256 80 256 120 128 120
+ ZOrder -1
+}
+
+#
+# Names
+#
+Element Checkbox ID EL_PROFILE_PROFILE1
+{
+ Position 82 126 -2
+ Size 232 36
+ Picture 0 0 0
+ PictureSize 256 36
+ Text "[Create New Player]"
+ Alignment Center
+ TextColor (255,255,72,255)
+ CharSize 0.68 0.68
+ Font 2
+ Texture "ButProfiles"
+ State Normal 1 254 2 254 2 255 1 255
+ State Pressed 0 148 256 148 256 184 0 184
+ TextState Over (255,255,160,255)
+ TextState Pressed (255,255,72,255)
+ Filter Screen
+ ZOrder -2
+ Interrupt 1
+}
+
+Element Checkbox ID EL_PROFILE_PROFILE2
+{
+ Position 82 164 -2
+ Size 232 36
+ Picture 0 0 0
+ PictureSize 256 36
+ Text "[Create New Player]"
+ Alignment Center
+ TextColor (255,255,72,255)
+ CharSize 0.68 0.68
+ Font 2
+ Texture "ButProfiles"
+ State Normal 1 254 2 254 2 255 1 255
+ State Pressed 0 148 256 148 256 184 0 184
+ TextState Over (255,255,160,255)
+ TextState Pressed (255,255,72,255)
+ Filter Screen
+ ZOrder -2
+ Interrupt 1
+}
+
+Element Checkbox ID EL_PROFILE_PROFILE3
+{
+ Position 82 202 -2
+ Size 232 36
+ Picture 0 0 0
+ PictureSize 256 36
+ Text "[Create New Player]"
+ Alignment Center
+ TextColor (255,255,72,255)
+ CharSize 0.68 0.68
+ Font 2
+ Texture "ButProfiles"
+ State Normal 1 254 2 254 2 255 1 255
+ State Pressed 0 148 256 148 256 184 0 184
+ TextState Over (255,255,160,255)
+ TextState Pressed (255,255,72,255)
+ Filter Screen
+ ZOrder -2
+ Interrupt 1
+}
+
+Element Checkbox ID EL_PROFILE_PROFILE4
+{
+ Position 82 240 -2
+ Size 232 36
+ Picture 0 0 0
+ PictureSize 256 36
+ Text "[Create New Player]"
+ Alignment Center
+ TextColor (255,255,72,255)
+ CharSize 0.68 0.68
+ Font 2
+ Texture "ButProfiles"
+ State Normal 1 254 2 254 2 255 1 255
+ State Pressed 0 148 256 148 256 184 0 184
+ TextState Over (255,255,160,255)
+ TextState Pressed (255,255,72,255)
+ Filter Screen
+ ZOrder -2
+ Interrupt 1
+}
+
+Element Checkbox ID EL_PROFILE_PROFILE5
+{
+ Position 82 278 -2
+ Size 232 36
+ Picture 0 0 0
+ PictureSize 256 36
+ Text "[Create New Player]"
+ Alignment Center
+ TextColor (255,255,72,255)
+ CharSize 0.68 0.68
+ Font 2
+ Texture "ButProfiles"
+ State Normal 1 254 2 254 2 255 1 255
+ State Pressed 0 148 256 148 256 184 0 184
+ TextState Over (255,255,160,255)
+ TextState Pressed (255,255,72,255)
+ Filter Screen
+ ZOrder -2
+ Interrupt 1
+}
+
+Element Checkbox ID EL_PROFILE_PROFILE6
+{
+ Position 82 316 -2
+ Size 232 36
+ Picture 0 0 0
+ PictureSize 256 36
+ Text "[Create New Player]"
+ Alignment Center
+ TextColor (255,255,72,255)
+ CharSize 0.68 0.68
+ Font 2
+ Texture "ButProfiles"
+ State Normal 1 254 2 254 2 255 1 255
+ State Pressed 0 148 256 148 256 184 0 184
+ TextState Over (255,255,160,255)
+ TextState Pressed (255,255,72,255)
+ Filter Screen
+ ZOrder -2
+ Interrupt 1
+}
+
+

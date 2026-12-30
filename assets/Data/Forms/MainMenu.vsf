@@ -1,0 +1,211 @@
+ScreenWidth 1024
+
+define EL_MAINMENU_STARTQUEST		1
+define EL_MAINMENU_EXIT			2
+define EL_MAINMENU_OPTIONS		3
+define EL_MAINMENU_INSTRUCTIONS	4
+define EL_MAINMENU_HIGHSCORES		5
+define EL_MAINMENU_PROFILES		6
+
+Position 0 0 -3
+Size 1024 768
+Color FFFFFFFF
+
+# Start Quest
+Element Static
+{
+ Position 35 251 0
+ Size 240 90
+ Text " "
+ Texture "ButtonsRedLongBase"
+ State Normal 0 0 240 0 240 90 0 90
+}
+
+Element Static
+{
+ Position 275 251 0
+ Size 78 90
+ Text " "
+ Texture "ButtonsRedLongBase"
+ State Normal 18 162 96 162 96 252 18 252
+}
+
+Element Button ID EL_MAINMENU_STARTQUEST
+{
+# Position 64 268 -1
+# Size 256 56
+ Position 35 251 -1
+ Size 318 90
+ Picture 29 17 0
+ PictureSize 256 56
+ Text " "
+ Texture "ButStartOptions"
+ State Normal 0 254 1 254 1 255 0 255
+ State Pressed 0 56 256 56 256 112 0 112
+ State Over 0 0 256 0 256 56 0 56
+ ZOrder -1
+}
+
+# Options
+Element Static
+{
+ Position 38 349 0
+ Size 240 72
+ Text " "
+ Texture "ButtonsRedLongBase"
+ State Normal 0 90 240 90 240 162 0 162
+}
+
+Element Static
+{
+ Position 278 349 0
+ Size 72 72
+ Text " "
+ Texture "ButtonsRedLongBase"
+ State Normal 112 162 184 162 184 234 112 234
+}
+
+Element Button ID EL_MAINMENU_OPTIONS
+{
+ Position 65 366 -1
+ Size 256 38
+ Text " "
+ Texture "ButStartOptions"
+ State Normal 0 254 1 254 1 255 0 255
+ State Pressed 0 150 256 150 256 188 0 188
+ State Over 0 112 256 112 256 150 0 150
+ ZOrder -1
+}
+
+# Instructions
+Element Static
+{
+ Position 38 429 0
+ Size 240 72
+ Text " "
+ Texture "ButtonsRedLongBase"
+ State Normal 0 90 240 90 240 162 0 162
+}
+
+Element Static
+{
+ Position 278 429 0
+ Size 72 72
+ Text " "
+ Texture "ButtonsRedLongBase"
+ State Normal 112 162 184 162 184 234 112 234
+}
+
+Element Button ID EL_MAINMENU_INSTRUCTIONS
+{
+ Position 65 446 -1
+ Size 256 38
+ Text " "
+ Texture "ButInstructionsHigh"
+ State Normal 0 0 256 0 256 38 0 38
+ State Pressed 0 76 256 76 256 114 0 114
+ State Over 0 38 256 38 256 76 0 76
+ ZOrder -1
+}
+
+# High Scores
+Element Static
+{
+ Position 38 509 0
+ Size 240 72
+ Text " "
+ Texture "ButtonsRedLongBase"
+ State Normal 0 90 240 90 240 162 0 162
+}
+
+Element Static
+{
+ Position 278 509 0
+ Size 72 72
+ Text " "
+ Texture "ButtonsRedLongBase"
+ State Normal 112 162 184 162 184 234 112 234
+}
+
+Element Button ID EL_MAINMENU_HIGHSCORES
+{
+ Position 65 526 -1
+ Size 256 38
+ Text " "
+ Texture "ButInstructionsHigh"
+ State Normal 0 114 256 114 256 152 0 152
+ State Pressed 0 190 256 190 256 228 0 228
+ State Over 0 152 256 152 256 190 0 190
+ ZOrder -1
+}
+
+# Quit
+Element Static
+{
+ Position 38 589 0
+ Size 240 72
+ Text " "
+ Texture "ButtonsRedLongBase"
+ State Normal 0 90 240 90 240 162 0 162
+}
+
+Element Static
+{
+ Position 278 589 0
+ Size 72 72
+ Text " "
+ Texture "ButtonsRedLongBase"
+ State Normal 112 162 184 162 184 234 112 234
+}
+
+Element Button ID EL_MAINMENU_EXIT
+{
+ Position 65 606 -1
+ Size 256 38
+ Text " "
+ Texture "ButQuit"
+ State Normal 0 0 256 0 256 38 0 38
+ State Pressed 0 76 256 76 256 114 0 114
+ State Over 0 38 256 38 256 76 0 76
+ ZOrder -1
+}
+
+# Profiles
+Element Static
+{
+ Position 0 12 0
+ Size 1024 40
+ Text "Welcome,"
+ Alignment Center
+ TextColor (255,244,104,255)
+ Font 2
+ Interrupt 1
+}
+
+Element Button ID EL_MAINMENU_PROFILES
+{
+ Position 256 56 0
+ Size 512 40
+ Text "(Чтобы выбрать игрока, щелкните здесь)"
+ Alignment Center
+ CharSize 0.72 0.72
+ TextColor (209,199,73,255)
+ Texture "ButStartOptions"
+ State Normal 0 254 1 254 1 255 0 255
+ TextState Over (255,255,72,255)
+ TextState Pressed (255,244,104,255)
+ Font 2
+}
+
+# Номер версии
+Element Static
+{
+ Position 2 756 0
+ Size 200 12
+ Text " "
+ TextColor(220,220,255,180)
+ CharSize 0.84 0.84
+ Font 3
+ Interrupt 2
+}
+

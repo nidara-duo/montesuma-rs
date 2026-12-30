@@ -1,0 +1,919 @@
+ScreenWidth 1024
+
+define EL_MAP_CONTINUE			150
+define EL_MAP_MAIN			151
+define EL_MAP_NEWSPAPER1		152
+define EL_MAP_NEWSPAPER2		153
+define EL_MAP_NEWSPAPER3		154
+define EL_MAP_NEWSPAPER4		155
+define EL_MAP_TROPHIES			159
+
+Position 0 0 -10
+Size 1024 768
+Color FFFFFFFF
+
+Element Static
+{
+ Position 0 0 0
+ Size 1024 768
+ Text " "
+ Texture "MapBack"
+ TextureSize 1024 1024
+ State Normal 0 0 1024 0 1024 768 0 768
+}
+
+Element Static
+{
+ Position 612 64 -2
+ Size 354 424
+ Text " "
+ Alignment Center
+ Interval 1.3
+ NoteShift 0 192 0
+ TextColor FFFFFF40
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 830 30 -2
+ Size 80 22
+ Text "1-1"
+ Alignment Left
+ TextColor (255,211,70,255)
+ Font 1
+ ZOrder -1
+ Interrupt 10
+}
+
+Element Static
+{
+ Position 821 674 -8
+ Size 184 72
+ Text " "
+ Texture "Headers"
+ State Normal 0 184 184 184 184 256 0 256
+ ZOrder -8
+}
+
+Element Button ID EL_MAP_CONTINUE
+{
+ Position 821 674 -9
+ Size 184 72
+ Picture 24 17 0
+ PictureSize 136 38
+ Text " "
+ Texture "SmallButtons"
+ State Normal 0 114 136 114 136 152 0 152
+ State Over 0 152 136 152 136 190 0 190
+ State Pressed 0 190 136 190 136 228 0 228
+ ZOrder -9
+}
+
+Element Static
+{
+ Position 20 674 -2
+ Size 184 72
+ Text " "
+ Texture "Headers"
+ State Normal 0 184 184 184 184 256 0 256
+ ZOrder -1
+}
+
+Element Button ID EL_MAP_MAIN
+{
+ Position 20 674 -4
+ Size 184 72
+ Picture 27 17 0
+ PictureSize 128 38
+ Text " "
+ Texture "SmallButtons"
+ State Normal 128 0 256 0 256 38 128 38
+ State Over 128 38 256 38 256 76 128 76
+ State Pressed 128 76 256 76 256 114 128 114
+ ZOrder -4
+}
+
+Element Static
+{
+ Position 356 674 -8
+ Size 240 72
+ Text " "
+ Texture "ButtonsRedLongBase"
+ State Normal 0 90 240 90 240 162 0 162
+ ZOrder -8
+}
+
+Element Static
+{
+ Position 596 674 -8
+ Size 72 72
+ Text " "
+ Texture "ButtonsRedLongBase"
+ State Normal 112 162 184 162 184 234 112 234
+ ZOrder -8
+}
+
+Element Button ID EL_MAP_TROPHIES
+{
+ Position 383 691 -9
+ Size 256 38
+ Text " "
+ Texture "ButQuit"
+ State Normal 0 114 256 114 256 152 0 152
+ State Pressed 0 190 256 190 256 228 0 228
+ State Over 0 152 256 152 256 190 0 190
+ ZOrder -9
+}
+
+#
+# Разницы
+#
+
+# 2
+Element Static
+{
+ Position 73 362 -1
+ Size 254 254
+ Text " "
+ Texture "MapBack"
+ TextureSize 1024 1024
+ State Normal 1 769 255 769 255 1023 1 1023
+ ZOrder -1
+ Interrupt 2
+}
+
+Element Static
+{
+ Position 241 288 -1
+ Size 254 254
+ Text " "
+ Texture "MapBack"
+ TextureSize 1024 1024
+ State Normal 257 769 511 769 511 1023 257 1023
+ ZOrder -1
+ Interrupt 2
+}
+
+# 3
+Element Static
+{
+ Position 73 160 -1
+ Size 254 456
+ Text " "
+ Texture "MapBack"
+ TextureSize 1024 1024
+ State Normal 969 769 969 1023 513 1023 513 769
+ ZOrder -1
+ Interrupt 3
+}
+
+Element Static
+{
+ Position 327 286 -1
+ Size 186 254
+ Text " "
+ Texture "MapDiff3"
+ TextureSize 256 256
+ State Normal 1 1 187 1 187 255 1 255
+ ZOrder -1
+ Interrupt 3
+}
+
+Element Static
+{
+ Position 327 540 -1
+ Size 186 14
+ Text " "
+ Texture "MapDiff3"
+ TextureSize 256 256
+ State Normal 203 1 203 187 189 187 189 1
+ ZOrder -1
+ Interrupt 3
+}
+
+# 4
+Element Static
+{
+ Position 66 377 -1
+ Size 506 240
+ Text " "
+ Texture "MapDiff4_1"
+ TextureSize 512 256
+ State Normal 1 1 507 1 507 241 1 241
+ ZOrder -1
+ Interrupt 4
+}
+
+Element Static
+{
+ Position 66 123 -1
+ Size 506 254
+ Text " "
+ Texture "MapDiff4_2"
+ TextureSize 512 256
+ State Normal 1 1 507 1 507 255 1 255
+ ZOrder -1
+ Interrupt 4
+}
+
+# 5
+Element Static
+{
+ Position 66 377 -1
+ Size 506 240
+ Text " "
+ Texture "MapDiff4_1"
+ TextureSize 512 256
+ State Normal 1 1 507 1 507 241 1 241
+ ZOrder -1
+ Interrupt 5
+}
+
+Element Static
+{
+ Position 66 123 -1
+ Size 506 254
+ Text " "
+ Texture "MapDiff5_1"
+ TextureSize 512 256
+ State Normal 1 1 507 1 507 255 1 255
+ ZOrder -1
+ Interrupt 5
+}
+
+Element Static
+{
+ Position 208 16 -1
+ Size 240 107
+ Text " "
+ Texture "MapDiff5_2"
+ TextureSize 256 256
+ State Normal 1 1 241 1 241 108 1 108
+ ZOrder -1
+ Interrupt 5
+}
+
+Element Static
+{
+ Position 208 70 -3
+ Size 40 72
+ Text " "
+ Texture "MapDiff5_2"
+ TextureSize 256 256
+ State Normal 0 184 40 184 40 256 0 256
+ Filter Mul
+ ZOrder -3
+ Interrupt 5
+}
+
+Element Static
+{
+ Position 208 70 -3
+ Size 40 72
+ Text " "
+ Texture "MapDiff5_2"
+ TextureSize 256 256
+ State Normal 0 112 40 112 40 184 0 184
+ ZOrder -4
+ Interrupt 5
+}
+
+# Тень флага
+Element Static
+{
+ Position 0 0 -9
+ Size 80 70
+ Text " "
+ Texture "GemProgress"
+ State Normal 4 164 84 164 84 234 4 234
+ Filter Mul
+ ZOrder -9
+ Interrupt 30
+}
+
+# Флаг
+Element Static
+{
+ Position 3 -28 -10
+ Size 56 62
+ Text " "
+ Texture "GemProgress"
+ State Normal 88 162 144 162 144 224 88 224
+ ZOrder -10
+ Interrupt 31
+}
+
+#
+# Газеты
+#
+
+Element Static
+{
+ Position 799 528 -3
+ Size 225 240
+ Text " "
+ Texture "MapNewspapers"
+ TextureSize 512 512
+ State Normal 31 16 256 16 256 256 31 256
+ ZOrder -3
+ Interrupt 11
+}
+
+Element Static
+{
+ Position 675 528 -4
+ Size 240 240
+ Text " "
+ Texture "MapNewspapers"
+ TextureSize 512 512
+ State Normal 268 16 508 16 508 256 268 256
+ ZOrder -4
+ Interrupt 12
+}
+
+Element Static
+{
+ Position 511 528 -5
+ Size 200 240
+ Text " "
+ Texture "MapNewspapers"
+ TextureSize 512 512
+ State Normal 52 272 252 272 252 512 52 512
+ ZOrder -5
+ Interrupt 13
+}
+
+Element Static
+{
+ Position 373 528 -6
+ Size 230 240
+ Text " "
+ Texture "MapNewspapers"
+ TextureSize 512 512
+ State Normal 278 272 508 272 508 512 278 512
+ ZOrder -6
+ Interrupt 14
+}
+
+Element Button ID EL_MAP_NEWSPAPER1
+{
+ Position 824 544 -7
+ Size 200 130
+ Picture -26 -16 0
+ PictureSize 226 240
+ Text " "
+ Texture "MapSelectors"
+ State Normal 127 127 128 127 128 128 127 128
+ State Over 0 0 113 0 113 120 0 120
+ State Pressed 0 0 113 0 113 120 0 120
+ Filter Add
+ ZOrder -7
+ Interrupt 21
+}
+
+Element Button ID EL_MAP_NEWSPAPER2
+{
+ Position 688 544 -7
+ Size 136 130
+ Picture -13 -16 0
+ PictureSize 240 240
+ Text " "
+ Texture "MapSelectors"
+ State Normal 127 127 128 127 128 128 127 128
+ State Over 128 0 248 0 248 120 128 120
+ State Pressed 128 0 248 0 248 120 128 120
+ Filter Add
+ ZOrder -7
+ Interrupt 22
+}
+
+Element Button ID EL_MAP_NEWSPAPER3
+{
+ Position 574 544 -7
+ Size 114 130
+ Picture -63 -16 0
+ PictureSize 200 240
+ Text " "
+ Texture "MapSelectors"
+ State Normal 127 127 128 127 128 128 127 128
+ State Over 0 128 100 128 100 248 0 248
+ State Pressed 0 128 100 128 100 248 0 248
+ Filter Add
+ ZOrder -7
+ Interrupt 23
+}
+
+Element Button ID EL_MAP_NEWSPAPER4
+{
+ Position 446 544 -7
+ Size 128 130
+ Picture -73 -16 0
+ PictureSize 230 240
+ Text " "
+ Texture "MapSelectors"
+ State Normal 127 127 128 127 128 128 127 128
+ State Over 128 128 243 128 243 248 128 248
+ State Pressed 128 128 243 128 243 248 128 248
+ Filter Add
+ ZOrder -7
+ Interrupt 24
+}
+
+
+#
+# Галки
+#
+
+Element Static
+{
+ Position 126 470 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 101
+}
+
+Element Static
+{
+ Position 164 503 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 102
+}
+
+Element Static
+{
+ Position 209 447 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 103
+}
+
+Element Static
+{
+ Position 231 498 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 104
+}
+
+Element Static
+{
+ Position 213 539 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 105
+}
+
+Element Static
+{
+ Position 378 354 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 201
+}
+
+Element Static
+{
+ Position 324 356 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 202
+}
+
+Element Static
+{
+ Position 283 396 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 203
+}
+
+Element Static
+{
+ Position 326 443 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 204
+}
+
+Element Static
+{
+ Position 381 424 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 205
+}
+
+Element Static
+{
+ Position 427 363 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 206
+}
+
+Element Static
+{
+ Position 280 224 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 301
+}
+
+Element Static
+{
+ Position 268 284 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 302
+}
+
+Element Static
+{
+ Position 255 259 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 303
+}
+
+Element Static
+{
+ Position 193 258 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 304
+}
+
+Element Static
+{
+ Position 169 300 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 305
+}
+
+Element Static
+{
+ Position 99 265 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 306
+}
+
+Element Static
+{
+ Position 144 252 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 307
+}
+
+Element Static
+{
+ Position 121 247 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 308
+}
+
+Element Static
+{
+ Position 510 231 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 401
+}
+
+Element Static
+{
+ Position 461 227 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 402
+}
+
+Element Static
+{
+ Position 452 201 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 403
+}
+
+Element Static
+{
+ Position 401 212 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 404
+}
+
+Element Static
+{
+ Position 401 239 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 405
+}
+
+Element Static
+{
+ Position 400 271 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 406
+}
+
+Element Static
+{
+ Position 399 308 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 407
+}
+
+Element Static
+{
+ Position 490 287 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 408
+}
+
+Element Static
+{
+ Position 473 253 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 409
+}
+
+Element Static
+{
+ Position 440 269 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 410
+}
+
+Element Static
+{
+ Position 283 112 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 501
+}
+
+Element Static
+{
+ Position 255 83 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 502
+}
+
+Element Static
+{
+ Position 240 72 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 503
+}
+
+Element Static
+{
+ Position 226 89 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 504
+}
+
+Element Static
+{
+ Position 246 140 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 505
+}
+
+Element Static
+{
+ Position 273 170 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 506
+}
+
+Element Static
+{
+ Position 337 175 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 507
+}
+
+Element Static
+{
+ Position 409 142 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 508
+}
+
+Element Static
+{
+ Position 412 102 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 509
+}
+
+Element Static
+{
+ Position 398 76 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 510
+}
+
+Element Static
+{
+ Position 387 110 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 511
+}
+
+Element Static
+{
+ Position 386 141 -2
+ Size 21 25
+ Text " "
+ Texture "Daw"
+ TextureSize 32 32
+ Color FF790000 State Normal 0 0 21 0 21 25 0 25
+ ZOrder -2
+ Interrupt 512
+}
+

@@ -1,0 +1,26 @@
+ScreenWidth 1024
+
+define EL_WINBOX_X							280
+
+Position 512 0 -650
+Size 512 32
+Color FFFFFFFF
+
+Element Button ID EL_WINBOX_X
+{
+ Position 471 1 0
+ Size 42 28
+ Text "Save&Exit(Alt+F4)"
+ Alignment Right 
+ NoteShift -44 0 0 
+ SpecialNoteWidth 256
+ CharSize 0.72 0.72
+ TextColor (255,255,72,192)
+ Color C0FFFFFF
+ Texture "Headers"
+ State Normal 128 100 170 100 170 128 128 128
+ State Over 170 100 212 100 212 128 170 128
+ State Pressed 128 128 170 128 170 156 128 156
+ TextState Over (255,255,120,192)
+ TextState Pressed (255,255,120,192)
+}

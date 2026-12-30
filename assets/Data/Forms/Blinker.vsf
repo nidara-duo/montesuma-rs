@@ -1,0 +1,68 @@
+ScreenWidth 1024
+
+define EL_BLINKER_STOP		170
+
+Position 318 0 -60
+Size 664 768
+Color FFFFFFFF
+
+Element Static
+{
+ Position 0 48 -1
+ Size 664 32
+ Text "Бонус уровень"
+ TextColor (255,255,128,255)
+ Font 2
+ Alignment Center
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 0 92 -1
+ Size 664 32
+ Text "Поймайте все цветные фишки!"
+ TextColor (255,255,72,255)
+ Alignment Center
+}
+
+Element Static
+{
+ Position 0 468 -1
+ Size 664 32
+ Text "Как только увидите цветную фишку,"
+ Text "Нажмите эту кнопку!"
+ TextColor (255,255,100,255)
+ Alignment Center
+ Interval 1.2
+ Font 2
+ Interrupt 2
+}
+
+Element Static
+{
+ Position 240 552 -1
+ Size 184 72
+ Text " "
+ Texture "Headers"
+ State Normal 0 184 184 184 184 256 0 256
+ ZOrder -1
+ Interrupt 4
+}
+
+Element Button ID EL_BLINKER_STOP
+{
+ Position 240 552 -2
+ Size 184 72
+ Picture 27 17 0
+ PictureSize 128 38
+ Text " "
+ Texture "SmallButtons"
+ State Normal 0 0 128 0 128 38 0 38
+ State Over 0 38 128 38 128 76 0 76
+ State Pressed 0 76 128 76 128 114 0 114
+ ZOrder -2
+ Interrupt 3
+}
+
+

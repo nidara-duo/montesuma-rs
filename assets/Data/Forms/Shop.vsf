@@ -1,0 +1,1608 @@
+ScreenWidth 1024
+
+define EL_SHOP_MAIN				30
+define EL_SHOP_CONTINUE				31
+define EL_SHOP_STARSPAN				32
+
+define EL_SHOP_PLUS0				40
+define EL_SHOP_PLUS1				41
+define EL_SHOP_PLUS2				42
+define EL_SHOP_PLUS3				43
+define EL_SHOP_PLUS4				44
+define EL_SHOP_PLUS5				45
+define EL_SHOP_PLUS6				46
+define EL_SHOP_PLUS7				47
+define EL_SHOP_PLUS8				48
+define EL_SHOP_PLUS9				49
+define EL_SHOP_PLUS10				50
+define EL_SHOP_PLUS11				51
+define EL_SHOP_PLUS12				52
+define EL_SHOP_PLUS13				53
+define EL_SHOP_PLUS14				54
+define EL_SHOP_PLUS15				55
+define EL_SHOP_MINUS0				60
+define EL_SHOP_MINUS1				61
+define EL_SHOP_MINUS2				62
+define EL_SHOP_MINUS3				63
+define EL_SHOP_MINUS4				64
+define EL_SHOP_MINUS5				65
+define EL_SHOP_MINUS6				66
+define EL_SHOP_MINUS7				67
+define EL_SHOP_MINUS8				68
+define EL_SHOP_MINUS9				69
+define EL_SHOP_MINUS10				70
+define EL_SHOP_MINUS11				71
+define EL_SHOP_MINUS12				72
+define EL_SHOP_MINUS13				73
+define EL_SHOP_MINUS14				74
+define EL_SHOP_MINUS15				75
+define EL_SHOP_BASE0				80
+define EL_SHOP_BASE1				81
+define EL_SHOP_BASE2				82
+define EL_SHOP_BASE3				83
+define EL_SHOP_BASE4				84
+define EL_SHOP_BASE5				85
+define EL_SHOP_BASE6				86
+define EL_SHOP_BASE7				87
+define EL_SHOP_BASE8				88
+define EL_SHOP_BASE9				89
+define EL_SHOP_BASE10				90
+define EL_SHOP_BASE11				91
+define EL_SHOP_BASE12				92
+define EL_SHOP_BASE13				93
+define EL_SHOP_BASE14				94
+define EL_SHOP_BASE15				95
+define EL_SHOP_PAN0				100
+define EL_SHOP_PAN1				101
+define EL_SHOP_PAN2				102
+define EL_SHOP_PAN3				103
+define EL_SHOP_PAN4				104
+define EL_SHOP_PAN5				105
+define EL_SHOP_PAN6				106
+define EL_SHOP_PAN7				107
+define EL_SHOP_PAN8				108
+define EL_SHOP_PAN9				109
+define EL_SHOP_PAN10				110
+define EL_SHOP_PAN11				111
+define EL_SHOP_PAN12				112
+define EL_SHOP_PAN13				113
+define EL_SHOP_PAN14				114
+define EL_SHOP_PAN15				115
+
+
+Position 0 0 0
+Size 1024 768
+Color FFFFFFFF
+
+# фон
+Element Static
+{
+ Position 0 0 0
+ Size 1024 768
+ Color (66,78,60,255)
+ Texture "White"
+ TextureSize 4 4
+ State Normal 0 0 4 0 4 4 0 4
+ Filter Mul
+ ZOrder 1
+}
+
+Element Static
+{
+ Position 0 0 0
+ Size 1024 768
+ Color C0FFFFFF
+ Texture "ShopBack"
+ TextureSize 256 256
+ State Normal 0 0 256 0 256 192 0 192
+ Filter Add
+ Interrupt 6
+}
+
+#
+# --------------  Панель  --------------------
+
+# Описание
+Element Static
+{
+ Position 160 610 -1
+ Size 704 148
+ Text "Some text with description"
+ TextColor (255,255,74,255)
+ Alignment Center
+ SpecialNoteWidth 640
+ NoteShift 0 50 0
+ Texture "ShopFrame"
+ TextureSize 1024 256
+ State Normal 8 8 712 8 712 156 8 156
+ Filter Mul
+ ZOrder -1
+ Interrupt 1
+}
+
+# Рамка
+Element Static
+{
+ Position 152 602 -2
+ Size 720 22
+ Text " "
+ Texture "ShopFrame"
+ TextureSize 1024 256
+ State Normal 0 164 720 164 720 186 0 186
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 152 720 -2
+ Size 720 46
+ Text " "
+ Texture "ShopFrame"
+ TextureSize 1024 256
+ State Normal 0 190 720 190 720 236 0 236
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 152 624 -2
+ Size 40 96
+ Text " "
+ Texture "ShopFrame"
+ TextureSize 1024 256
+ State Normal 720 28 760 28 760 124 720 124
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 832 624 -2
+ Size 40 96
+ Text " "
+ Texture "ShopFrame"
+ TextureSize 1024 256
+ State Normal 760 28 800 28 800 124 760 124
+ ZOrder -2
+}
+
+Element Static ID EL_SHOP_STARSPAN
+{
+ Position 376 722 -2
+ Size 270 40
+ Text " "
+ Color 00000000
+ Texture "ShopFrame"
+ TextureSize 1024 256
+ State Normal 760 28 800 28 800 124 760 124
+ ZOrder -2
+ Interrupt 7
+}
+
+# No More Stars
+Element Static
+{
+ Position 390 730 -3
+ Size 244 24
+ Text " "
+ Texture "ShopFrame"
+ TextureSize 1024 256
+ State Normal 720 0 964 0 964 24 720 24
+ Filter Add
+ ZOrder -3
+ Interrupt 2
+}
+
+# Кнопки панели
+Element Button ID EL_SHOP_MAIN
+{
+ Position 4 645 -3
+ Size 168 80
+ Text " "
+ Texture "ShopCtrls1"
+ TextureSize 256 256
+ State Normal 0 0 168 0 168 80 0 80
+ State Pressed 0 160 168 160 168 240 0 240
+ State Over 0 80 168 80 168 160 0 160
+ ZOrder -3
+}
+
+Element Button ID EL_SHOP_CONTINUE
+{
+ Position 854 645 -3
+ Size 168 80
+ Text " "
+ Texture "ShopCtrls2"
+ TextureSize 256 256
+ State Normal 0 0 168 0 168 80 0 80
+ State Pressed 0 160 168 160 168 240 0 240
+ State Over 0 80 168 80 168 160 0 160
+ ZOrder -3
+}
+
+
+#
+# =======================  Подставки  ===========================
+#
+
+Element Button ID EL_SHOP_MINUS0
+{
+ Position 43 208 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 168 68 200 68 200 100 168 100
+ State Pressed 168 132 200 132 200 164 168 164
+ State Over 168 100 200 100 200 132 168 132
+ State Disabled 168 164 200 164 200 196 168 196
+ ZOrder -4
+ Interrupt 20
+}
+
+Element Button ID EL_SHOP_PLUS0
+{
+ Position 154 208 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 200 68 232 68 232 100 200 100
+ State Pressed 200 132 232 132 232 164 200 164
+ State Over 200 100 232 100 232 132 200 132
+ State Disabled 200 164 232 164 232 196 200 196
+ ZOrder -4
+ Interrupt 40
+}
+
+Element Static ID EL_SHOP_PAN0
+{
+ Position 74 206 -4
+ Size 81 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 171 0 252 0 252 32 171 32
+ ZOrder -4
+ Interrupt 200
+}
+
+Element Static ID EL_SHOP_BASE0
+{
+ Position 51 22 -4
+ Size 132 184
+ Text " "
+ Color 00000000
+ Texture "ShopCtrls1"
+ State Normal 0 0 1 0 1 1 0 1 
+ ZOrder -4
+ Interrupt 220
+}
+
+
+Element Button ID EL_SHOP_MINUS1
+{
+ Position 237 208 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 168 68 200 68 200 100 168 100
+ State Pressed 168 132 200 132 200 164 168 164
+ State Over 168 100 200 100 200 132 168 132
+ State Disabled 168 164 200 164 200 196 168 196
+ ZOrder -4
+ Interrupt 21
+}
+
+Element Button ID EL_SHOP_PLUS1
+{
+ Position 348 208 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 200 68 232 68 232 100 200 100
+ State Pressed 200 132 232 132 232 164 200 164
+ State Over 200 100 232 100 232 132 200 132
+ State Disabled 200 164 232 164 232 196 200 196
+ ZOrder -4
+ Interrupt 41
+}
+
+Element Static ID EL_SHOP_PAN1
+{
+ Position 268 206 -4
+ Size 81 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 171 0 252 0 252 32 171 32
+ ZOrder -4
+ Interrupt 201
+}
+
+Element Static ID EL_SHOP_BASE1
+{
+ Position 227 25 -4
+ Size 134 181
+ Text " "
+ Color 00000000
+ Texture "ShopCtrls1"
+ State Normal 0 0 1 0 1 1 0 1 
+ ZOrder -4
+ Interrupt 221
+}
+
+
+Element Button ID EL_SHOP_MINUS2
+{
+ Position 441 208 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 168 68 200 68 200 100 168 100
+ State Pressed 168 132 200 132 200 164 168 164
+ State Over 168 100 200 100 200 132 168 132
+ State Disabled 168 164 200 164 200 196 168 196
+ ZOrder -4
+ Interrupt 22
+}
+
+Element Button ID EL_SHOP_PLUS2
+{
+ Position 552 208 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 200 68 232 68 232 100 200 100
+ State Pressed 200 132 232 132 232 164 200 164
+ State Over 200 100 232 100 232 132 200 132
+ State Disabled 200 164 232 164 232 196 200 196
+ ZOrder -4
+ Interrupt 42
+}
+
+Element Static ID EL_SHOP_PAN2
+{
+ Position 472 206 -4
+ Size 81 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 171 32 252 32 252 64 171 64
+ ZOrder -4
+ Interrupt 202
+}
+
+Element Static ID EL_SHOP_BASE2
+{
+ Position 423 7 -4
+ Size 132 199
+ Text " "
+ Color 00000000
+ Texture "ShopCtrls1"
+ State Normal 0 0 1 0 1 1 0 1 
+ ZOrder -4
+ Interrupt 222
+}
+
+
+Element Button ID EL_SHOP_MINUS3
+{
+ Position 643 208 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 168 68 200 68 200 100 168 100
+ State Pressed 168 132 200 132 200 164 168 164
+ State Over 168 100 200 100 200 132 168 132
+ State Disabled 168 164 200 164 200 196 168 196
+ ZOrder -4
+ Interrupt 23
+}
+
+Element Button ID EL_SHOP_PLUS3
+{
+ Position 754 208 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 200 68 232 68 232 100 200 100
+ State Pressed 200 132 232 132 232 164 200 164
+ State Over 200 100 232 100 232 132 200 132
+ State Disabled 200 164 232 164 232 196 200 196
+ ZOrder -4
+ Interrupt 43
+}
+
+Element Static ID EL_SHOP_PAN3
+{
+ Position 674 206 -4
+ Size 81 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 171 0 252 0 252 32 171 32
+ ZOrder -4
+ Interrupt 203
+}
+
+Element Static ID EL_SHOP_BASE3
+{
+ Position 658 19 -4
+ Size 112 187
+ Text " "
+ Color 00000000
+ Texture "ShopCtrls1"
+ State Normal 0 0 1 0 1 1 0 1 
+ ZOrder -4
+ Interrupt 223
+}
+
+
+Element Button ID EL_SHOP_MINUS4
+{
+ Position 838 208 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 168 68 200 68 200 100 168 100
+ State Pressed 168 132 200 132 200 164 168 164
+ State Over 168 100 200 100 200 132 168 132
+ State Disabled 168 164 200 164 200 196 168 196
+ ZOrder -4
+ Interrupt 24
+}
+
+Element Button ID EL_SHOP_PLUS4
+{
+ Position 949 208 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 200 68 232 68 232 100 200 100
+ State Pressed 200 132 232 132 232 164 200 164
+ State Over 200 100 232 100 232 132 200 132
+ State Disabled 200 164 232 164 232 196 200 196
+ ZOrder -4
+ Interrupt 44
+}
+
+Element Static ID EL_SHOP_PAN4
+{
+ Position 869 206 -4
+ Size 81 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 171 0 252 0 252 32 171 32
+ ZOrder -4
+ Interrupt 204
+}
+
+Element Static ID EL_SHOP_BASE4
+{
+ Position 847 25 -4
+ Size 116 181
+ Text " "
+ Color 00000000
+ Texture "ShopCtrls1"
+ State Normal 0 0 1 0 1 1 0 1 
+ ZOrder -4
+ Interrupt 224
+}
+
+
+Element Button ID EL_SHOP_MINUS5
+{
+ Position 43 426 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 168 68 200 68 200 100 168 100
+ State Pressed 168 132 200 132 200 164 168 164
+ State Over 168 100 200 100 200 132 168 132
+ State Disabled 168 164 200 164 200 196 168 196
+ ZOrder -4
+ Interrupt 25
+}
+
+Element Button ID EL_SHOP_PLUS5
+{
+ Position 154 426 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 200 68 232 68 232 100 200 100
+ State Pressed 200 132 232 132 232 164 200 164
+ State Over 200 100 232 100 232 132 200 132
+ State Disabled 200 164 232 164 232 196 200 196
+ ZOrder -4
+ Interrupt 45
+}
+
+Element Static ID EL_SHOP_PAN5
+{
+ Position 74 424 -4
+ Size 81 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 171 0 252 0 252 32 171 32
+ ZOrder -4
+ Interrupt 205
+}
+
+Element Static ID EL_SHOP_BASE5
+{
+ Position 26 249 -4
+ Size 180 175
+ Text " "
+ Color 00000000
+ Texture "ShopCtrls1"
+ State Normal 0 0 1 0 1 1 0 1 
+ ZOrder -4
+ Interrupt 225
+}
+
+
+Element Button ID EL_SHOP_MINUS6
+{
+ Position 249 413 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 168 68 200 68 200 100 168 100
+ State Pressed 168 132 200 132 200 164 168 164
+ State Over 168 100 200 100 200 132 168 132
+ State Disabled 168 164 200 164 200 196 168 196
+ ZOrder -4
+ Interrupt 26
+}
+
+Element Button ID EL_SHOP_PLUS6
+{
+ Position 360 413 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 200 68 232 68 232 100 200 100
+ State Pressed 200 132 232 132 232 164 200 164
+ State Over 200 100 232 100 232 132 200 132
+ State Disabled 200 164 232 164 232 196 200 196
+ ZOrder -4
+ Interrupt 46
+}
+
+Element Static ID EL_SHOP_PAN6
+{
+ Position 280 411 -4
+ Size 81 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 171 0 252 0 252 32 171 32
+ ZOrder -4
+ Interrupt 206
+}
+
+Element Static ID EL_SHOP_BASE6
+{
+ Position 250 268 -4
+ Size 162 143
+ Text " "
+ Color 00000000
+ Texture "ShopCtrls1"
+ State Normal 0 0 1 0 1 1 0 1 
+ ZOrder -4
+ Interrupt 226
+}
+
+
+Element Button ID EL_SHOP_MINUS7
+{
+ Position 443 413 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 168 68 200 68 200 100 168 100
+ State Pressed 168 132 200 132 200 164 168 164
+ State Over 168 100 200 100 200 132 168 132
+ State Disabled 168 164 200 164 200 196 168 196
+ ZOrder -4
+ Interrupt 27
+}
+
+Element Button ID EL_SHOP_PLUS7
+{
+ Position 554 413 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 200 68 232 68 232 100 200 100
+ State Pressed 200 132 232 132 232 164 200 164
+ State Over 200 100 232 100 232 132 200 132
+ State Disabled 200 164 232 164 232 196 200 196
+ ZOrder -4
+ Interrupt 47
+}
+
+Element Static ID EL_SHOP_PAN7
+{
+ Position 474 411 -4
+ Size 81 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 171 0 252 0 252 32 171 32
+ ZOrder -4
+ Interrupt 207
+}
+
+Element Static ID EL_SHOP_BASE7
+{
+ Position 425 280 -4
+ Size 178 131
+ Text " "
+ Color 00000000
+ Texture "ShopCtrls1"
+ State Normal 0 0 1 0 1 1 0 1 
+ ZOrder -4
+ Interrupt 227
+}
+
+
+Element Button ID EL_SHOP_MINUS8
+{
+ Position 630 413 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 168 68 200 68 200 100 168 100
+ State Pressed 168 132 200 132 200 164 168 164
+ State Over 168 100 200 100 200 132 168 132
+ State Disabled 168 164 200 164 200 196 168 196
+ ZOrder -4
+ Interrupt 28
+}
+
+Element Button ID EL_SHOP_PLUS8
+{
+ Position 741 413 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 200 68 232 68 232 100 200 100
+ State Pressed 200 132 232 132 232 164 200 164
+ State Over 200 100 232 100 232 132 200 132
+ State Disabled 200 164 232 164 232 196 200 196
+ ZOrder -4
+ Interrupt 48
+}
+
+Element Static ID EL_SHOP_PAN8
+{
+ Position 661 411 -4
+ Size 81 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 171 0 252 0 252 32 171 32
+ ZOrder -4
+ Interrupt 208
+}
+
+Element Static ID EL_SHOP_BASE8
+{
+ Position 638 255 -4
+ Size 136 156
+ Text " "
+ Color 00000000
+ Texture "ShopCtrls1"
+ State Normal 0 0 1 0 1 1 0 1 
+ ZOrder -4
+ Interrupt 228
+}
+
+
+Element Button ID EL_SHOP_MINUS9
+{
+ Position 838 426 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 168 68 200 68 200 100 168 100
+ State Pressed 168 132 200 132 200 164 168 164
+ State Over 168 100 200 100 200 132 168 132
+ State Disabled 168 164 200 164 200 196 168 196
+ ZOrder -4
+ Interrupt 29
+}
+
+Element Button ID EL_SHOP_PLUS9
+{
+ Position 949 426 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 200 68 232 68 232 100 200 100
+ State Pressed 200 132 232 132 232 164 200 164
+ State Over 200 100 232 100 232 132 200 132
+ State Disabled 200 164 232 164 232 196 200 196
+ ZOrder -4
+ Interrupt 49
+}
+
+Element Static ID EL_SHOP_PAN9
+{
+ Position 869 424 -4
+ Size 81 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 171 0 252 0 252 32 171 32
+ ZOrder -4
+ Interrupt 209
+}
+
+Element Static ID EL_SHOP_BASE9
+{
+ Position 834 251 -4
+ Size 140 173
+ Text " "
+ Color 00000000
+ Texture "ShopCtrls1"
+ State Normal 0 0 1 0 1 1 0 1 
+ ZOrder -4
+ Interrupt 229
+}
+
+
+Element Button ID EL_SHOP_MINUS10
+{
+ Position 43 565 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 168 68 200 68 200 100 168 100
+ State Pressed 168 132 200 132 200 164 168 164
+ State Over 168 100 200 100 200 132 168 132
+ State Disabled 168 164 200 164 200 196 168 196
+ ZOrder -4
+ Interrupt 30
+}
+
+Element Button ID EL_SHOP_PLUS10
+{
+ Position 154 565 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 200 68 232 68 232 100 200 100
+ State Pressed 200 132 232 132 232 164 200 164
+ State Over 200 100 232 100 232 132 200 132
+ State Disabled 200 164 232 164 232 196 200 196
+ ZOrder -4
+ Interrupt 50
+}
+
+Element Static ID EL_SHOP_PAN10
+{
+ Position 74 563 -4
+ Size 81 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 171 32 252 32 252 64 171 64
+ ZOrder -4
+ Interrupt 210
+}
+
+Element Static ID EL_SHOP_BASE10
+{
+ Position 45 460 -4
+ Size 132 103
+ Text " "
+ Color 00000000
+ Texture "ShopCtrls1"
+ State Normal 0 0 1 0 1 1 0 1 
+ ZOrder -4
+ Interrupt 230
+}
+
+
+Element Button ID EL_SHOP_MINUS11
+{
+ Position 202 565 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 168 68 200 68 200 100 168 100
+ State Pressed 168 132 200 132 200 164 168 164
+ State Over 168 100 200 100 200 132 168 132
+ State Disabled 168 164 200 164 200 196 168 196
+ ZOrder -4
+ Interrupt 31
+}
+
+Element Button ID EL_SHOP_PLUS11
+{
+ Position 313 565 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 200 68 232 68 232 100 200 100
+ State Pressed 200 132 232 132 232 164 200 164
+ State Over 200 100 232 100 232 132 200 132
+ State Disabled 200 164 232 164 232 196 200 196
+ ZOrder -4
+ Interrupt 51
+}
+
+Element Static ID EL_SHOP_PAN11
+{
+ Position 233 563 -4
+ Size 81 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 171 32 252 32 252 64 171 64
+ ZOrder -4
+ Interrupt 211
+}
+
+Element Static ID EL_SHOP_BASE11
+{
+ Position 204 460 -4
+ Size 132 103
+ Text " "
+ Color 00000000
+ Texture "ShopCtrls1"
+ State Normal 0 0 1 0 1 1 0 1 
+ ZOrder -4
+ Interrupt 231
+}
+
+
+Element Button ID EL_SHOP_MINUS12
+{
+ Position 361 565 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 168 68 200 68 200 100 168 100
+ State Pressed 168 132 200 132 200 164 168 164
+ State Over 168 100 200 100 200 132 168 132
+ State Disabled 168 164 200 164 200 196 168 196
+ ZOrder -4
+ Interrupt 32
+}
+
+Element Button ID EL_SHOP_PLUS12
+{
+ Position 472 565 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 200 68 232 68 232 100 200 100
+ State Pressed 200 132 232 132 232 164 200 164
+ State Over 200 100 232 100 232 132 200 132
+ State Disabled 200 164 232 164 232 196 200 196
+ ZOrder -4
+ Interrupt 52
+}
+
+Element Static ID EL_SHOP_PAN12
+{
+ Position 392 563 -4
+ Size 81 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 171 32 252 32 252 64 171 64
+ ZOrder -4
+ Interrupt 212
+}
+
+Element Static ID EL_SHOP_BASE12
+{
+ Position 363 460 -4
+ Size 132 103
+ Text " "
+ Color 00000000
+ Texture "ShopCtrls1"
+ State Normal 0 0 1 0 1 1 0 1 
+ ZOrder -4
+ Interrupt 232
+}
+
+
+Element Button ID EL_SHOP_MINUS13
+{
+ Position 520 565 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 168 68 200 68 200 100 168 100
+ State Pressed 168 132 200 132 200 164 168 164
+ State Over 168 100 200 100 200 132 168 132
+ State Disabled 168 164 200 164 200 196 168 196
+ ZOrder -4
+ Interrupt 33
+}
+
+Element Button ID EL_SHOP_PLUS13
+{
+ Position 631 565 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 200 68 232 68 232 100 200 100
+ State Pressed 200 132 232 132 232 164 200 164
+ State Over 200 100 232 100 232 132 200 132
+ State Disabled 200 164 232 164 232 196 200 196
+ ZOrder -4
+ Interrupt 53
+}
+
+Element Static ID EL_SHOP_PAN13
+{
+ Position 551 563 -4
+ Size 81 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 171 32 252 32 252 64 171 64
+ ZOrder -4
+ Interrupt 213
+}
+
+Element Static ID EL_SHOP_BASE13
+{
+ Position 522 460 -4
+ Size 132 103
+ Text " "
+ Color 00000000
+ Texture "ShopCtrls1"
+ State Normal 0 0 1 0 1 1 0 1 
+ ZOrder -4
+ Interrupt 233
+}
+
+
+Element Button ID EL_SHOP_MINUS14
+{
+ Position 679 565 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 168 68 200 68 200 100 168 100
+ State Pressed 168 132 200 132 200 164 168 164
+ State Over 168 100 200 100 200 132 168 132
+ State Disabled 168 164 200 164 200 196 168 196
+ ZOrder -4
+ Interrupt 34
+}
+
+Element Button ID EL_SHOP_PLUS14
+{
+ Position 790 565 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 200 68 232 68 232 100 200 100
+ State Pressed 200 132 232 132 232 164 200 164
+ State Over 200 100 232 100 232 132 200 132
+ State Disabled 200 164 232 164 232 196 200 196
+ ZOrder -4
+ Interrupt 54
+}
+
+Element Static ID EL_SHOP_PAN14
+{
+ Position 710 563 -4
+ Size 81 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 171 32 252 32 252 64 171 64
+ ZOrder -4
+ Interrupt 214
+}
+
+Element Static ID EL_SHOP_BASE14
+{
+ Position 681 460 -4
+ Size 132 103
+ Text " "
+ Color 00000000
+ Texture "ShopCtrls1"
+ State Normal 0 0 1 0 1 1 0 1 
+ ZOrder -4
+ Interrupt 234
+}
+
+
+Element Button ID EL_SHOP_MINUS15
+{
+ Position 838 565 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 168 68 200 68 200 100 168 100
+ State Pressed 168 132 200 132 200 164 168 164
+ State Over 168 100 200 100 200 132 168 132
+ State Disabled 168 164 200 164 200 196 168 196
+ ZOrder -4
+ Interrupt 35
+}
+
+Element Button ID EL_SHOP_PLUS15
+{
+ Position 949 565 -4
+ Size 32 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 200 68 232 68 232 100 200 100
+ State Pressed 200 132 232 132 232 164 200 164
+ State Over 200 100 232 100 232 132 200 132
+ State Disabled 200 164 232 164 232 196 200 196
+ ZOrder -4
+ Interrupt 55
+}
+
+Element Static ID EL_SHOP_PAN15
+{
+ Position 869 563 -4
+ Size 81 32
+ Text " "
+ Texture "ShopCtrls1"
+ State Normal 171 32 252 32 252 64 171 64
+ ZOrder -4
+ Interrupt 215
+}
+
+Element Static ID EL_SHOP_BASE15
+{
+ Position 840 460 -4
+ Size 132 103
+ Text " "
+ Color 00000000
+ Texture "ShopCtrls1"
+ State Normal 0 0 1 0 1 1 0 1 
+ ZOrder -4
+ Interrupt 235
+}
+
+
+#
+# --------------------------- Образы апгрейдов -------------------
+#
+
+#
+# Часы
+#
+# Тень от часов
+Element Static
+{
+ Position 238 267 -1
+ Size 176 144
+ Text " "
+ Texture "ShopMul"
+ TextureSize 512 512
+ State Normal 0 380 88 380 88 452 0 452
+ Filter Mul
+ ZOrder -1
+ Interrupt 400
+}
+
+# Корпус часов
+Element Static
+{
+ Position 250 268 -4
+ Size 162 128
+ Text " "
+ Texture "ShopColor"
+ TextureSize 512 512
+ State Normal 0 380 162 380 162 508 0 508
+ ZOrder -4
+ Interrupt 400
+}
+
+# Заполнение часов
+Element Static
+{
+ Position 271 288 -5
+ Size 88 88
+ Text " "
+ Color (80,255,80,64)
+ Texture "ShopBW"
+ TextureSize 512 512
+ State Normal 303 380 347 380 347 424 303 424
+ ZOrder -5
+ Interrupt 3
+}
+
+Element Static
+{
+ Position 271 288 -5
+ Size 88 88
+ Text " "
+ Color (80,255,80,64)
+ Texture "ShopBW"
+ TextureSize 512 512
+ State Normal 303 424 347 424 347 468 303 468
+ ZOrder -5
+ Interrupt 3
+}
+
+Element Static
+{
+ Position 271 288 -5
+ Size 88 88
+ Text " "
+ Color (80,255,80,64)
+ Texture "ShopBW"
+ TextureSize 512 512
+ State Normal 347 424 391 424 391 468 347 468
+ ZOrder -5
+ Interrupt 3
+}
+
+Element Static
+{
+ Position 271 288 -5
+ Size 88 88
+ Text " "
+ Color (80,255,80,64)
+ Texture "ShopBW"
+ TextureSize 512 512
+ State Normal 347 380 391 380 391 424 347 424 
+ ZOrder -5
+ Interrupt 3
+}
+
+# часовая стрелка
+Element Static
+{
+ Position 305 297 -6
+ Size 16 44
+ Text " "
+ Texture "ShopMul"
+ TextureSize 512 512
+ State Normal 0 452 16 452 16 496 0 496 
+ Filter Mul
+ ZOrder -6
+ Interrupt 400
+}
+
+# Тень минутной стрелки
+Element Static
+{
+ Position 285 325 -6
+ Size 54 16
+ Text " "
+ Texture "ShopMul"
+ TextureSize 512 512
+ State Normal 16 452 70 452 70 468 16 468
+ Filter Mul
+ ZOrder -6
+ Interrupt 4
+}
+
+# Минутная стрелка
+Element Static
+{
+ Position 288 324.5 -6
+ Size 54 16
+ Text " "
+ Texture "ShopMul"
+ TextureSize 512 512
+ State Normal 16 468 70 468 70 484 16 484
+ Filter Mul
+ ZOrder -6
+ Interrupt 4
+}
+
+#Стекло
+Element Static
+{
+ Position 264 282 -7
+ Size 104 92
+ Text " "
+ Texture "ShopMul"
+ TextureSize 512 512
+ State Normal 164 380 268 380 268 472 164 472
+ Filter Screen
+ ZOrder -7
+ Interrupt 400
+}
+
+
+#
+# Песочница
+#
+# Общее гало
+Element Static
+{
+ Position 386 248 -1
+ Size 250 168
+ Text " "
+ Color (255,220,104,255)
+ Texture "ShopBW"
+ TextureSize 512 512
+ State Normal 178 380 303 380 303 464 178 464
+ ZOrder -1
+ Interrupt 401
+}
+
+# Лучевое гало
+Element Static
+{
+ Position 375 243 -2
+ Size 268 176
+ Text " "
+ Texture "ShopMul"
+ TextureSize 512 512
+ State Normal 268 380 402 380 402 468 268 468
+ Filter Screen
+ ZOrder -2
+ Interrupt 401
+}
+
+# Лучи
+Element Static
+{
+ Position 370 242 -3
+ Size 278 182
+ Text " "
+ Texture "ShopSandboxRays"
+ State Normal 38 38 218 38 218 218 38 218
+ Filter Add
+ ZOrder -3
+ Interrupt 5
+}
+
+# Задняя стенка
+Element Static
+{
+ Position 425 304 -4
+ Size 178 60
+ Text " "
+ Texture "ShopColor"
+ TextureSize 512 512
+ State Normal 162 380 340 380 340 440 162 440
+ ZOrder -4
+ Interrupt 401
+}
+
+#
+# Плодородие
+#
+# Тень плодородия
+Element Static
+{
+ Position 635 252 -1
+ Size 152 164
+ Text " "
+ Texture "ShopMul"
+ TextureSize 512 512
+ State Normal 88 380 164 380 164 462 88 462
+ Filter Mul
+ ZOrder -1
+ Interrupt 402
+}
+
+# Уровень 0
+Element Static
+{
+ Position 638 255 -4
+ Size 136 148
+ Text " "
+ Texture "ShopPr"
+ State Normal 0 0 136 0 136 148 0 148
+ ZOrder -4
+ Interrupt 100
+}
+
+# Уровень 1
+Element Static
+{
+ Position 638 255 -4
+ Size 136 66
+ Text " "
+ Texture "ShopPr"
+ State Normal 0 0 136 0 136 66 0 66
+ ZOrder -4
+ Interrupt 101
+}
+
+Element Static
+{
+ Position 638 321 -4
+ Size 136 48
+ Text " "
+ Texture "ShopPr"
+ State Normal 0 152 136 152 136 200 0 200
+ ZOrder -4
+ Interrupt 101
+}
+
+Element Static
+{
+ Position 638 369 -4
+ Size 136 34
+ Text " "
+ Texture "ShopPr"
+ State Normal 0 114 136 114 136 148 0 148
+ ZOrder -4
+ Interrupt 101
+}
+
+# Уровень 2
+Element Static
+{
+ Position 638 255 -4
+ Size 136 66
+ Text " "
+ Texture "ShopPr"
+ State Normal 0 0 136 0 136 66 0 66
+ ZOrder -4
+ Interrupt 102
+}
+
+Element Static
+{
+ Position 638 321 -4
+ Size 136 48
+ Text " "
+ Texture "ShopPr"
+ State Normal 0 204 136 204 136 252 0 252
+ ZOrder -4
+ Interrupt 102
+}
+
+Element Static
+{
+ Position 638 369 -4
+ Size 136 34
+ Text " "
+ Texture "ShopPr"
+ State Normal 0 114 136 114 136 148 0 148
+ ZOrder -4
+ Interrupt 102
+}
+
+# Уровень 3
+Element Static
+{
+ Position 638 255 -4
+ Size 96 114
+ Text " "
+ Texture "ShopPr"
+ State Normal 136 0 232 0 232 114 136 114
+ ZOrder -4
+ Interrupt 103
+}
+
+Element Static
+{
+ Position 734 255 -4
+ Size 40 66
+ Text " "
+ Texture "ShopPr"
+ State Normal 96 0 136 0 136 66 96 66
+ ZOrder -4
+ Interrupt 103
+}
+
+Element Static
+{
+ Position 734 321 -4
+ Size 40 48
+ Text " "
+ Texture "ShopPr"
+ State Normal 96 204 136 204 136 252 96 252
+ ZOrder -4
+ Interrupt 103
+}
+
+Element Static
+{
+ Position 638 369 -4
+ Size 136 34
+ Text " "
+ Texture "ShopPr"
+ State Normal 0 114 136 114 136 148 0 148
+ ZOrder -4
+ Interrupt 103
+}
+
+# Уровень 4
+Element Static
+{
+ Position 638 255 -4
+ Size 96 114
+ Text " "
+ Texture "ShopPr"
+ State Normal 136 128 232 128 232 242 136 242
+ ZOrder -4
+ Interrupt 104
+}
+
+Element Static
+{
+ Position 734 255 -4
+ Size 40 66
+ Text " "
+ Texture "ShopPr"
+ State Normal 96 0 136 0 136 66 96 66
+ ZOrder -4
+ Interrupt 104
+}
+
+Element Static
+{
+ Position 734 321 -4
+ Size 40 48
+ Text " "
+ Texture "ShopPr"
+ State Normal 96 204 136 204 136 252 96 252
+ ZOrder -4
+ Interrupt 104
+}
+
+Element Static
+{
+ Position 638 369 -4
+ Size 136 34
+ Text " "
+ Texture "ShopPr"
+ State Normal 0 114 136 114 136 148 0 148
+ ZOrder -4
+ Interrupt 104
+}
+
+
+#
+# Бонусы
+#
+Element Static
+{
+ Position 45 451 -1
+ Size 132 132
+ Text " "
+ Texture "ShopMul"
+ TextureSize 512 512
+ State Normal 402 380 468 380 468 446 402 446
+ ZOrder -1
+ Filter Mul
+# Interrupt 60
+}
+
+Element Static
+{
+ Position 93 489 -2
+ Size 36 56
+ Text " "
+ Color 32FFFFFF
+ Texture "ShopColor"
+ TextureSize 512 512
+ State Normal 452 184 488 184 488 240 452 240
+ ZOrder -2
+ Interrupt 60
+}
+
+Element Static
+{
+ Position 204 451 -1
+ Size 132 132
+ Text " "
+ Texture "ShopMul"
+ TextureSize 512 512
+ State Normal 402 380 468 380 468 446 402 446
+ ZOrder -1
+ Filter Mul
+# Interrupt 61
+}
+
+Element Static
+{
+ Position 252 489 -2
+ Size 36 56
+ Text " "
+ Color 32FFFFFF
+ Texture "ShopColor"
+ TextureSize 512 512
+ State Normal 452 184 488 184 488 240 452 240
+ ZOrder -2
+ Interrupt 61
+}
+
+Element Static
+{
+ Position 363 451 -1
+ Size 132 132
+ Text " "
+ Texture "ShopMul"
+ TextureSize 512 512
+ State Normal 402 380 468 380 468 446 402 446
+ ZOrder -1
+ Filter Mul
+# Interrupt 62
+}
+
+Element Static
+{
+ Position 411 489 -2
+ Size 36 56
+ Text " "
+ Color 32FFFFFF
+ Texture "ShopColor"
+ TextureSize 512 512
+ State Normal 452 184 488 184 488 240 452 240
+ ZOrder -2
+ Interrupt 62
+}
+
+Element Static
+{
+ Position 522 451 -1
+ Size 132 132
+ Text " "
+ Texture "ShopMul"
+ TextureSize 512 512
+ State Normal 402 380 468 380 468 446 402 446
+ ZOrder -1
+ Filter Mul
+# Interrupt 63
+}
+
+Element Static
+{
+ Position 570 489 -2
+ Size 36 56
+ Text " "
+ Color 32FFFFFF
+ Texture "ShopColor"
+ TextureSize 512 512
+ State Normal 452 184 488 184 488 240 452 240
+ ZOrder -2
+ Interrupt 63
+}
+
+Element Static
+{
+ Position 681 451 -1
+ Size 132 132
+ Text " "
+ Texture "ShopMul"
+ TextureSize 512 512
+ State Normal 402 380 468 380 468 446 402 446
+ ZOrder -1
+ Filter Mul
+# Interrupt 64
+}
+
+Element Static
+{
+ Position 729 489 -2
+ Size 36 56
+ Text " "
+ Color 32FFFFFF
+ Texture "ShopColor"
+ TextureSize 512 512
+ State Normal 452 184 488 184 488 240 452 240
+ ZOrder -2
+ Interrupt 64
+}
+
+Element Static
+{
+ Position 840 451 -1
+ Size 132 132
+ Text " "
+ Texture "ShopMul"
+ TextureSize 512 512
+ State Normal 402 380 468 380 468 446 402 446
+ ZOrder -1
+ Filter Mul
+# Interrupt 65
+}
+
+Element Static
+{
+ Position 888 489 -2
+ Size 36 56
+ Text " "
+ Color 32FFFFFF
+ Texture "ShopColor"
+ TextureSize 512 512
+ State Normal 452 184 488 184 488 240 452 240
+ ZOrder -2
+ Interrupt 65
+}
+
+
+

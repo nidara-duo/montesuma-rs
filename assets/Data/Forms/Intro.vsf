@@ -1,0 +1,174 @@
+ScreenWidth 1024
+
+Position 0 0 -25
+Size 1024 768
+Color FFFFFFFF
+
+
+# Эми
+Element Static
+{
+ Position 89 30 -1
+ Size 204 230
+ Text " "
+ Texture "Intro"
+ TextureSize 512 512
+ State Normal 308 0 512 0 512 230 308 230
+ ZOrder -1
+}
+
+Element Static
+{
+ Position 89 260 -1
+ Size 308 508
+ Text " "
+ Texture "Intro"
+ TextureSize 512 512
+ State Normal 0 4 308 4 308 512 0 512
+ ZOrder -1
+}
+
+# Текст
+Element Static
+{
+ Position 424 16 -2
+ Size 576 32
+ Text " "
+ Text "Археологический музей. Канкун Мексика 1935"
+ Text " "
+ Text "Мисс Эмили Джонс, студентка 4 курса археологического факультета, во время летних каникул устроилась на работу в архив Археологического музея. На нее возложили каталогизацию экспонатов, а также работу в уникальной библиотеке музея. Но не эта бумажная возня привлекала мисс Джонс, для нее это была уникальная возможность изучить редчайшее наследие древних культур, некогда существовавших на территории нынешней Мексики."
+ Text "Особенно Мисс Джонс интересовала странная каменная композиция непонятного назначения, которая находилась прямо в библиотеке Музея."
+ TextColor (255,255,72,255)
+ CharSize 0.7 0.7
+ Font 2
+ Interrupt 1
+}
+
+Element Static
+{
+ Position 424 16 -2
+ Size 576 32
+ Text " "
+ Text "В старинных заметках испанского монаха, некогда насаждавшего истинную веру среди ацтекских племен, упоминалась похожая конструкция, причем монах считал, что это – карта, указывающая путь в тайную долину, вторую столицу Ацтеков. По многочисленным преданиям в этой тайной долине хранился магический календарь Монесумы, дарующий его обладателю долголетие. Монах упоминал, что солнечные камни, добытые в древней магической игре, покажут дорогу. На самом же изваянии никаких указаний обнаружить так и не удалось. Зато в дальнем уголке хранилища нашлась коробка с непонятными цветными фишками, некоторые из которых были инкрустированы кристаллами. Мисс Джонс долго комбинировала их так, и этак, пока в один прекрасный момент фишки не встали правильно, и… испарились, оставив кристаллы. Но это было не само удивительное, чудеса продолжались… на месте исчезнувших фишек появились новые…"
+ TextColor (255,255,72,255)
+ CharSize 0.7 0.7
+ Font 2
+ Interrupt 1
+}
+
+
+# Подкладка под текст
+Element Static
+{
+ Position 400 0 -2
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 0 0 32 0 32 32 0 32
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 432 0 -2
+ Size 560 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 256 0 256 560 224 560 224 0
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 992 0 -2
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 32 0 64 0 64 32 32 32
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 400 32 -2
+ Size 32 704
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 128 0 160 0 160 704 128 704
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 992 32 -2
+ Size 32 704
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 160 0 192 0 192 704 160 704
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 400 736 -2
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 64 0 96 0 96 32 64 32
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 432 736 -2
+ Size 560 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 224 0 224 560 192 560 192 0
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 992 736 -2
+ Size 32 32
+ Text " "
+ Texture "ThinBorder"
+ TextureSize 256 32
+ State Normal 96 0 128 0 128 32 96 32
+ ZOrder -2
+}
+
+Element Static
+{
+ Position 416 16 -1
+ Size 592 736
+ Text " "
+ Texture "Back64"
+ TextureSize 64 64
+ State Normal 0 0 592 0 592 736 0 736
+ Filter Mul
+ ZOrder -1
+}
+
+
+Element Static
+{
+ Position 424 708 -1
+ Size 576 32
+ Text "Щелкните для продолжения..."
+ TextColor (255,255,120,255)
+ CharSize 0.72 0.72
+ Alignment Center
+ Font 2
+}
+
+
+

@@ -1,0 +1,17 @@
+ScreenWidth 1024
+
+Position 392 312 -50
+Size 512 128
+Color FFFFFFFF
+
+Element Static
+{
+ Position 0 48 -1
+ Size 512 48
+ Text "Level 1-1"
+ TextColor FFFFFF40
+ Alignment Center
+ Font 2
+ Interrupt 1
+}
+

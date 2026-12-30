@@ -1,0 +1,16 @@
+ScreenWidth 1024
+
+Position 0 0 0
+Size 1024 768
+Color FFFFFFFF
+
+Element Static
+{
+ Position 0 712 -1
+ Size 1024 48
+ Text "ўелкните мышкой или нажмите любую клавишу..."
+ TextColor (255,255,72,255)
+ Alignment Center
+ Font 2
+ Interrupt 1
+}
